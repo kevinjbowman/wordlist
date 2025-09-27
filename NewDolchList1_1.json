@@ -1,0 +1,4379 @@
+{
+ "wordList" :  [ 
+{ 
+"headWord": "a","rank": "4","words": ["a","an"]
+} 
+
+ , 
+{ 
+"headWord": "able","rank": "504","words": ["able","abler","ablest","ables","abled","abling","ablings"]
+} 
+
+ , 
+{ 
+"headWord": "about","rank": "32","words": ["about","abouts"]
+} 
+
+ , 
+{ 
+"headWord": "above","rank": "632","words": "above"
+} 
+
+ , 
+{ 
+"headWord": "across","rank": "512","words": "across"
+} 
+
+ , 
+{ 
+"headWord": "act","rank": "600","words": ["act","acts","acted","acting","actings"]
+} 
+
+ , 
+{ 
+"headWord": "action","rank": "658","words": ["action","actions","actioned","actioning","actionings"]
+} 
+
+ , 
+{ 
+"headWord": "activity","rank": "275","words": ["activity","activities"]
+} 
+
+ , 
+{ 
+"headWord": "add","rank": "561","words": ["add","adds","added","adding","addings"]
+} 
+
+ , 
+{ 
+"headWord": "adjective","rank": "711","words": ["adjective","adjectives","adj"]
+} 
+
+ , 
+{ 
+"headWord": "afraid","rank": "492","words": "afraid"
+} 
+
+ , 
+{ 
+"headWord": "after","rank": "114","words": "after"
+} 
+
+ , 
+{ 
+"headWord": "afternoon","rank": "673","words": ["afternoon","afternoons"]
+} 
+
+ , 
+{ 
+"headWord": "again","rank": "98","words": "again"
+} 
+
+ , 
+{ 
+"headWord": "ago","rank": "527","words": "ago"
+} 
+
+ , 
+{ 
+"headWord": "agree","rank": "551","words": ["agree","agrees","agreed","agreeing","agreeings"]
+} 
+
+ , 
+{ 
+"headWord": "air","rank": "383","words": ["air","airs","aired","airing","airings"]
+} 
+
+ , 
+{ 
+"headWord": "all","rank": "35","words": ["all","alls"]
+} 
+
+ , 
+{ 
+"headWord": "allow","rank": "851","words": ["allow","allows","allowed","allowing","allowings"]
+} 
+
+ , 
+{ 
+"headWord": "almost","rank": "510","words": ["almost","almosts"]
+} 
+
+ , 
+{ 
+"headWord": "alone","rank": "706","words": "alone"
+} 
+
+ , 
+{ 
+"headWord": "along","rank": "311","words": "along"
+} 
+
+ , 
+{ 
+"headWord": "aloud","rank": "375","words": "aloud"
+} 
+
+ , 
+{ 
+"headWord": "already","rank": "626","words": "already"
+} 
+
+ , 
+{ 
+"headWord": "also","rank": "155","words": "also"
+} 
+
+ , 
+{ 
+"headWord": "always","rank": "241","words": "always"
+} 
+
+ , 
+{ 
+"headWord": "amaze","rank": "649","words": ["amaze","amazes","amazed","amazing","amazings"]
+} 
+
+ , 
+{ 
+"headWord": "and","rank": "5","words": ["and","ands","anded","anding","n"]
+} 
+
+ , 
+{ 
+"headWord": "angry","rank": "417","words": ["angry","angrier","angriest"]
+} 
+
+ , 
+{ 
+"headWord": "animal","rank": "99","words": ["animal","animals"]
+} 
+
+ , 
+{ 
+"headWord": "another","rank": "198","words": "another"
+} 
+
+ , 
+{ 
+"headWord": "answer","rank": "130","words": ["answer","answers","answered","answering","answerings"]
+} 
+
+ , 
+{ 
+"headWord": "ant","rank": "680","words": ["ant","ants"]
+} 
+
+ , 
+{ 
+"headWord": "any","rank": "177","words": "any"
+} 
+
+ , 
+{ 
+"headWord": "anyone","rank": "623","words": "anyone"
+} 
+
+ , 
+{ 
+"headWord": "anything","rank": "346","words": ["anything","anythings"]
+} 
+
+ , 
+{ 
+"headWord": "apple","rank": "455","words": ["apple","apples"]
+} 
+
+ , 
+{ 
+"headWord": "area","rank": "406","words": ["area","areas"]
+} 
+
+ , 
+{ 
+"headWord": "arm","rank": "339","words": ["arm","arms","armed","arming","armings"]
+} 
+
+ , 
+{ 
+"headWord": "around","rank": "110","words": "around"
+} 
+
+ , 
+{ 
+"headWord": "arrive","rank": "520","words": ["arrive","arrives","arrived","arriving","arrivings"]
+} 
+
+ , 
+{ 
+"headWord": "art","rank": "579","words": ["art","arts"]
+} 
+
+ , 
+{ 
+"headWord": "artist","rank": "853","words": ["artist","artists"]
+} 
+
+ , 
+{ 
+"headWord": "as","rank": "36","words": "as"
+} 
+
+ , 
+{ 
+"headWord": "ask","rank": "59","words": ["ask","asks","asked","asking","askings"]
+} 
+
+ , 
+{ 
+"headWord": "at","rank": "27","words": "at"
+} 
+
+ , 
+{ 
+"headWord": "attention","rank": "776","words": ["attention","attentions"]
+} 
+
+ , 
+{ 
+"headWord": "aunt","rank": "633","words": ["aunt","aunts","Aunt","Aunts"]
+} 
+
+ , 
+{ 
+"headWord": "away","rank": "113","words": ["away","aways"]
+} 
+
+ , 
+{ 
+"headWord": "baby","rank": "332","words": ["baby","babies","babied","babying","babys"]
+} 
+
+ , 
+{ 
+"headWord": "back","rank": "88","words": ["back","backs","backed","backing","backings"]
+} 
+
+ , 
+{ 
+"headWord": "bad","rank": "225","words": ["bad","worse","worst","badder","baddest"]
+} 
+
+ , 
+{ 
+"headWord": "bag","rank": "386","words": ["bag","bags","bagged","bagging","baggings"]
+} 
+
+ , 
+{ 
+"headWord": "ball","rank": "309","words": ["ball","balls","balled","balling","ballings"]
+} 
+
+ , 
+{ 
+"headWord": "banana","rank": "483","words": ["banana","bananas"]
+} 
+
+ , 
+{ 
+"headWord": "bark","rank": "583","words": ["bark","barks","barked","barking","barkings"]
+} 
+
+ , 
+{ 
+"headWord": "bat","rank": "789","words": ["bat","bats","batted","batting","battings"]
+} 
+
+ , 
+{ 
+"headWord": "be","rank": "2","words": ["be","am","m","is","isn","s","are","re","aren","ain","been","was","wasn","were","weren","being","bein","beings"]
+} 
+
+ , 
+{ 
+"headWord": "beach","rank": "438","words": ["beach","beaches","beached","beaching","beachings"]
+} 
+
+ , 
+{ 
+"headWord": "bear","rank": "419","words": ["bear","bears","beared","bearing","borne","bearings"]
+} 
+
+ , 
+{ 
+"headWord": "beat","rank": "712","words": ["beat","beats","beating","beaten","beatings"]
+} 
+
+ , 
+{ 
+"headWord": "beautiful","rank": "239","words": "beautiful"
+} 
+
+ , 
+{ 
+"headWord": "because","rank": "118","words": ["because","cos"]
+} 
+
+ , 
+{ 
+"headWord": "become","rank": "224","words": ["become","becomes","became","becoming","becomeing","becomeings"]
+} 
+
+ , 
+{ 
+"headWord": "bed","rank": "263","words": ["bed","beds","bedded","bedding","beddings"]
+} 
+
+ , 
+{ 
+"headWord": "bedroom","rank": "778","words": ["bedroom","bedrooms","bedroomed"]
+} 
+
+ , 
+{ 
+"headWord": "bee","rank": "507","words": ["bee","bees","beeed","beeing","beeings"]
+} 
+
+ , 
+{ 
+"headWord": "beep","rank": "652","words": ["beep","beeps","beeped","beeping","beepings"]
+} 
+
+ , 
+{ 
+"headWord": "before","rank": "179","words": "before"
+} 
+
+ , 
+{ 
+"headWord": "begin","rank": "191","words": ["begin","begins","began","beginning","begun","beginned","beginnings"]
+} 
+
+ , 
+{ 
+"headWord": "behind","rank": "469","words": "behind"
+} 
+
+ , 
+{ 
+"headWord": "believe","rank": "333","words": ["believe","believes","believed","believing","believings"]
+} 
+
+ , 
+{ 
+"headWord": "bell","rank": "597","words": ["bell","bells","belled","belling","bellings"]
+} 
+
+ , 
+{ 
+"headWord": "below","rank": "867","words": "below"
+} 
+
+ , 
+{ 
+"headWord": "between","rank": "539","words": "between"
+} 
+
+ , 
+{ 
+"headWord": "big","rank": "100","words": ["big","bigger","biggest"]
+} 
+
+ , 
+{ 
+"headWord": "bike","rank": "549","words": ["bike","bikes","biked","biking","bikings"]
+} 
+
+ , 
+{ 
+"headWord": "bird","rank": "213","words": ["bird","birds","birded","birding","birdings"]
+} 
+
+ , 
+{ 
+"headWord": "birthday","rank": "442","words": ["birthday","birthdays"]
+} 
+
+ , 
+{ 
+"headWord": "bit","rank": "819","words": ["bit","bits","bitted","bitting","bittings"]
+} 
+
+ , 
+{ 
+"headWord": "black","rank": "356","words": ["black","blacks","blacked","blacking","blacker","blackest"]
+} 
+
+ , 
+{ 
+"headWord": "blow","rank": "640","words": ["blow","blows","blew","blowing","blown","blowed"]
+} 
+
+ , 
+{ 
+"headWord": "blue","rank": "216","words": ["blue","blues","blueed","blueing","bluer","bluest"]
+} 
+
+ , 
+{ 
+"headWord": "board","rank": "308","words": ["board","boards","boarded","boarding","boardings"]
+} 
+
+ , 
+{ 
+"headWord": "boat","rank": "330","words": ["boat","boats","boated","boating","boatings"]
+} 
+
+ , 
+{ 
+"headWord": "body","rank": "269","words": ["body","bodies","bodied","bodying","bodys"]
+} 
+
+ , 
+{ 
+"headWord": "bone","rank": "815","words": ["bone","bones","boned","boning","bonings"]
+} 
+
+ , 
+{ 
+"headWord": "boo","rank": "439","words": ["boo","boos","booed","booing","booings"]
+} 
+
+ , 
+{ 
+"headWord": "book","rank": "150","words": ["book","books","booked","booking","bookings"]
+} 
+
+ , 
+{ 
+"headWord": "boom","rank": "696","words": ["boom","booms","boomed","booming","boomings"]
+} 
+
+ , 
+{ 
+"headWord": "both","rank": "321","words": "both"
+} 
+
+ , 
+{ 
+"headWord": "bottle","rank": "735","words": ["bottle","bottles","bottled","bottling","bottlings"]
+} 
+
+ , 
+{ 
+"headWord": "bottom","rank": "717","words": ["bottom","bottoms","bottomed","bottoming","bottomings"]
+} 
+
+ , 
+{ 
+"headWord": "bowl","rank": "866","words": ["bowl","bowls","bowled","bowling","bowlings"]
+} 
+
+ , 
+{ 
+"headWord": "box","rank": "195","words": ["box","boxes","boxed","boxing","boxings"]
+} 
+
+ , 
+{ 
+"headWord": "boy","rank": "146","words": ["boy","boys"]
+} 
+
+ , 
+{ 
+"headWord": "bread","rank": "721","words": ["bread","breads","breaded","breading","breadings"]
+} 
+
+ , 
+{ 
+"headWord": "break","rank": "381","words": ["break","breaks","broke","breaking","broken"]
+} 
+
+ , 
+{ 
+"headWord": "breakfast","rank": "659","words": ["breakfast","breakfasts","breakfasted","breakfasting","breakfastings"]
+} 
+
+ , 
+{ 
+"headWord": "breathe","rank": "840","words": ["breathe","breathes","breathed","breathing","breathings"]
+} 
+
+ , 
+{ 
+"headWord": "bridge","rank": "787","words": ["bridge","bridges","bridged","bridging","bridgings"]
+} 
+
+ , 
+{ 
+"headWord": "bright","rank": "732","words": ["bright","brighter","brightest"]
+} 
+
+ , 
+{ 
+"headWord": "bring","rank": "253","words": ["bring","brings","brought","bringing","bringings"]
+} 
+
+ , 
+{ 
+"headWord": "brother","rank": "403","words": ["brother","brothers"]
+} 
+
+ , 
+{ 
+"headWord": "brown","rank": "526","words": ["brown","browns","browned","browning","browner","brownest"]
+} 
+
+ , 
+{ 
+"headWord": "brush","rank": "811","words": ["brush","brushes","brushed","brushing","brushings"]
+} 
+
+ , 
+{ 
+"headWord": "build","rank": "258","words": ["build","builds","builded","building","buildings","built"]
+} 
+
+ , 
+{ 
+"headWord": "bus","rank": "387","words": ["bus","buses","bused","busing","busings"]
+} 
+
+ , 
+{ 
+"headWord": "business","rank": "752","words": ["business","businesses"]
+} 
+
+ , 
+{ 
+"headWord": "busy","rank": "703","words": ["busy","busies","busied","busying","busier","busiest"]
+} 
+
+ , 
+{ 
+"headWord": "but","rank": "29","words": ["but","buts"]
+} 
+
+ , 
+{ 
+"headWord": "butterfly","rank": "761","words": ["butterfly","butterflies","butterflied","butterflying","butterflys"]
+} 
+
+ , 
+{ 
+"headWord": "buy","rank": "349","words": ["buy","buys","bought","buying","buyed"]
+} 
+
+ , 
+{ 
+"headWord": "by","rank": "73","words": "by"
+} 
+
+ , 
+{ 
+"headWord": "bye","rank": "380","words": "bye"
+} 
+
+ , 
+{ 
+"headWord": "cake","rank": "587","words": ["cake","cakes","caked","caking","cakings"]
+} 
+
+ , 
+{ 
+"headWord": "call","rank": "117","words": ["call","calls","called","calling","callings"]
+} 
+
+ , 
+{ 
+"headWord": "camera","rank": "868","words": ["camera","cameras"]
+} 
+
+ , 
+{ 
+"headWord": "can","rank": "26","words": ["can","cans","canned","canning","cannot"]
+} 
+
+ , 
+{ 
+"headWord": "captain","rank": "546","words": ["captain","captains","captained","captaining","capt","Captain","Captains","Capt"]
+} 
+
+ , 
+{ 
+"headWord": "car","rank": "243","words": ["car","cars"]
+} 
+
+ , 
+{ 
+"headWord": "card","rank": "354","words": ["card","cards","carded","carding","cardings"]
+} 
+
+ , 
+{ 
+"headWord": "care","rank": "411","words": ["care","cares","cared","caring","carings"]
+} 
+
+ , 
+{ 
+"headWord": "careful","rank": "872","words": "careful"
+} 
+
+ , 
+{ 
+"headWord": "carefully","rank": "691","words": "carefully"
+} 
+
+ , 
+{ 
+"headWord": "carry","rank": "541","words": ["carry","carries","carried","carrying","carryed","carrys"]
+} 
+
+ , 
+{ 
+"headWord": "castle","rank": "848","words": ["castle","castles","castled","castling","castlings"]
+} 
+
+ , 
+{ 
+"headWord": "cat","rank": "300","words": ["cat","cats"]
+} 
+
+ , 
+{ 
+"headWord": "catch","rank": "426","words": ["catch","catches","caught","catching","catched"]
+} 
+
+ , 
+{ 
+"headWord": "cause","rank": "598","words": ["cause","causes","caused","causing","causings"]
+} 
+
+ , 
+{ 
+"headWord": "cave","rank": "729","words": ["cave","caves","caved","caving","cavings"]
+} 
+
+ , 
+{ 
+"headWord": "center","rank": "800","words": ["center","centers","centered","centering","centerings","centre","centres","centred","centring","centrings"]
+} 
+
+ , 
+{ 
+"headWord": "chair","rank": "508","words": ["chair","chairs","chaired","chairing","chairings"]
+} 
+
+ , 
+{ 
+"headWord": "chance","rank": "675","words": ["chance","chances","chanced","chancing","chancings"]
+} 
+
+ , 
+{ 
+"headWord": "change","rank": "262","words": ["change","changes","changed","changing","changings"]
+} 
+
+ , 
+{ 
+"headWord": "chant","rank": "559","words": ["chant","chants","chanted","chanting","chantings"]
+} 
+
+ , 
+{ 
+"headWord": "chapter","rank": "522","words": ["chapter","chapters"]
+} 
+
+ , 
+{ 
+"headWord": "check","rank": "379","words": ["check","checks","checked","checking","checkings"]
+} 
+
+ , 
+{ 
+"headWord": "cheer","rank": "533","words": ["cheer","cheers","cheered","cheering","cheerings"]
+} 
+
+ , 
+{ 
+"headWord": "cheese","rank": "722","words": ["cheese","cheeses"]
+} 
+
+ , 
+{ 
+"headWord": "chicken","rank": "494","words": ["chicken","chickens","chickened","chickening","chickenings"]
+} 
+
+ , 
+{ 
+"headWord": "child","rank": "61","words": ["child","childs","children","childrens"]
+} 
+
+ , 
+{ 
+"headWord": "chocolate","rank": "720","words": ["chocolate","chocolates"]
+} 
+
+ , 
+{ 
+"headWord": "choose","rank": "484","words": ["choose","chooses","chose","choosing","chosen","choosed"]
+} 
+
+ , 
+{ 
+"headWord": "chorus","rank": "830","words": ["chorus","choruses","chorused","chorusing","chorusings"]
+} 
+
+ , 
+{ 
+"headWord": "circle","rank": "247","words": ["circle","circles","circled","circling","circlings"]
+} 
+
+ , 
+{ 
+"headWord": "city","rank": "351","words": ["city","cities","citys"]
+} 
+
+ , 
+{ 
+"headWord": "clap","rank": "229","words": ["clap","claps","clapped","clapping","clappings"]
+} 
+
+ , 
+{ 
+"headWord": "class","rank": "197","words": ["class","classes","classed","classing","classings"]
+} 
+
+ , 
+{ 
+"headWord": "classroom","rank": "449","words": ["classroom","classrooms"]
+} 
+
+ , 
+{ 
+"headWord": "clean","rank": "350","words": ["clean","cleans","cleaned","cleaning","cleanings"]
+} 
+
+ , 
+{ 
+"headWord": "clear","rank": "775","words": ["clear","clears","cleared","clearing","clearer","clearest","clearings"]
+} 
+
+ , 
+{ 
+"headWord": "climb","rank": "377","words": ["climb","climbs","climbed","climbing","climbings"]
+} 
+
+ , 
+{ 
+"headWord": "clock","rank": "823","words": ["clock","clocks","clocked","clocking","clockings"]
+} 
+
+ , 
+{ 
+"headWord": "close","rank": "290","words": ["close","closes","closed","closing","closer","closest","closings"]
+} 
+
+ , 
+{ 
+"headWord": "clothes","rank": "306","words": "clothes"
+} 
+
+ , 
+{ 
+"headWord": "clue","rank": "739","words": ["clue","clues","clued","cluing","cluings"]
+} 
+
+ , 
+{ 
+"headWord": "coat","rank": "810","words": ["coat","coats","coated","coating","coatings"]
+} 
+
+ , 
+{ 
+"headWord": "cold","rank": "314","words": ["cold","colder","coldest","colds"]
+} 
+
+ , 
+{ 
+"headWord": "color","rank": "149","words": ["color","colors","colored","coloring","colorings","colour","colours","coloured","colouring","colourings"]
+} 
+
+ , 
+{ 
+"headWord": "come","rank": "54","words": ["come","comes","came","coming","comed","cometh","comin","comeing","comings"]
+} 
+
+ , 
+{ 
+"headWord": "company","rank": "862","words": ["company","companies","companys"]
+} 
+
+ , 
+{ 
+"headWord": "complete","rank": "447","words": ["complete","completes","completed","completing","completings"]
+} 
+
+ , 
+{ 
+"headWord": "computer","rank": "456","words": ["computer","computers"]
+} 
+
+ , 
+{ 
+"headWord": "continue","rank": "536","words": ["continue","continues","continued","continuing","continueing","continueings"]
+} 
+
+ , 
+{ 
+"headWord": "cook","rank": "454","words": ["cook","cooks","cooked","cooking","cookings"]
+} 
+
+ , 
+{ 
+"headWord": "cookie","rank": "159","words": ["cookie","cookies"]
+} 
+
+ , 
+{ 
+"headWord": "cool","rank": "580","words": ["cool","cools","cooled","cooling","coolest"]
+} 
+
+ , 
+{ 
+"headWord": "copy","rank": "674","words": ["copy","copies","copied","copying","copyings"]
+} 
+
+ , 
+{ 
+"headWord": "correct","rank": "382","words": ["correct","corrects","corrected","correcting","correctings"]
+} 
+
+ , 
+{ 
+"headWord": "could","rank": "74","words": ["could","couldn","coulda"]
+} 
+
+ , 
+{ 
+"headWord": "count","rank": "278","words": ["count","counts","counted","counting","countings"]
+} 
+
+ , 
+{ 
+"headWord": "country","rank": "270","words": ["country","countries","countrys"]
+} 
+
+ , 
+{ 
+"headWord": "course","rank": "410","words": ["course","courses","coursed","coursing","coursings"]
+} 
+
+ , 
+{ 
+"headWord": "cover","rank": "547","words": ["cover","covers","covered","covering","coverings"]
+} 
+
+ , 
+{ 
+"headWord": "cow","rank": "530","words": ["cow","cows","cowed","cowing","cowings"]
+} 
+
+ , 
+{ 
+"headWord": "crayon","rank": "463","words": ["crayon","crayons","crayoned","crayoning","crayonings"]
+} 
+
+ , 
+{ 
+"headWord": "create","rank": "771","words": ["create","creates","created","creating","creatings"]
+} 
+
+ , 
+{ 
+"headWord": "cross","rank": "773","words": ["cross","crosses","crossed","crossing","crossings"]
+} 
+
+ , 
+{ 
+"headWord": "crowd","rank": "702","words": ["crowd","crowds","crowded","crowding","crowdings"]
+} 
+
+ , 
+{ 
+"headWord": "cry","rank": "331","words": ["cry","cries","cried","crying","cryed"]
+} 
+
+ , 
+{ 
+"headWord": "culture","rank": "749","words": ["culture","cultures","cultured","culturing","culturings"]
+} 
+
+ , 
+{ 
+"headWord": "cup","rank": "767","words": ["cup","cups","cupped","cupping","cuppings"]
+} 
+
+ , 
+{ 
+"headWord": "cut","rank": "384","words": ["cut","cuts","cutted","cutting","cuttings"]
+} 
+
+ , 
+{ 
+"headWord": "dad","rank": "284","words": ["dad","dads","daddy","daddies","Dad","Dads","Daddy","Daddies"]
+} 
+
+ , 
+{ 
+"headWord": "dance","rank": "167","words": ["dance","dances","danced","dancing","danceing","danceings"]
+} 
+
+ , 
+{ 
+"headWord": "dangerous","rank": "581","words": "dangerous"
+} 
+
+ , 
+{ 
+"headWord": "dark","rank": "487","words": ["dark","darker","darkest"]
+} 
+
+ , 
+{ 
+"headWord": "daughter","rank": "797","words": ["daughter","daughters"]
+} 
+
+ , 
+{ 
+"headWord": "day","rank": "62","words": ["day","days","daies"]
+} 
+
+ , 
+{ 
+"headWord": "dead","rank": "570","words": ["dead","deader","deadest"]
+} 
+
+ , 
+{ 
+"headWord": "dear","rank": "821","words": ["dear","dears","dearer","dearest"]
+} 
+
+ , 
+{ 
+"headWord": "decide","rank": "458","words": ["decide","decides","decided","deciding","decidings"]
+} 
+
+ , 
+{ 
+"headWord": "deep","rank": "689","words": ["deep","deeper","deepest","deeps"]
+} 
+
+ , 
+{ 
+"headWord": "delicious","rank": "705","words": "delicious"
+} 
+
+ , 
+{ 
+"headWord": "describe","rank": "682","words": ["describe","describes","described","describing","describings"]
+} 
+
+ , 
+{ 
+"headWord": "desk","rank": "824","words": ["desk","desks"]
+} 
+
+ , 
+{ 
+"headWord": "dialog","rank": "845","words": ["dialog","dialogs","dialoged","dialoging","dialogue","dialogues","dialogued","dialoguing","dialoguings"]
+} 
+
+ , 
+{ 
+"headWord": "die","rank": "315","words": ["die","dies","died","dying","dieing","dieings"]
+} 
+
+ , 
+{ 
+"headWord": "different","rank": "165","words": "different"
+} 
+
+ , 
+{ 
+"headWord": "difficult","rank": "471","words": "difficult"
+} 
+
+ , 
+{ 
+"headWord": "dinner","rank": "565","words": ["dinner","dinners"]
+} 
+
+ , 
+{ 
+"headWord": "dinosaur","rank": "589","words": ["dinosaur","dinosaurs"]
+} 
+
+ , 
+{ 
+"headWord": "dirty","rank": "843","words": ["dirty","dirties","dirtied","dirtying","dirtier","dirtiest"]
+} 
+
+ , 
+{ 
+"headWord": "do","rank": "12","words": ["do","does","don","doesn","did","didn","doing","done","doin","doings"]
+} 
+
+ , 
+{ 
+"headWord": "doctor","rank": "192","words": ["doctor","doctors","doctored","doctoring","dr","Doctor","Doctors","Dr"]
+} 
+
+ , 
+{ 
+"headWord": "dog","rank": "202","words": ["dog","dogs","dogged","dogging","doggings"]
+} 
+
+ , 
+{ 
+"headWord": "doll","rank": "754","words": ["doll","dolls","dolled","dolling","dollings"]
+} 
+
+ , 
+{ 
+"headWord": "door","rank": "223","words": ["door","doors"]
+} 
+
+ , 
+{ 
+"headWord": "down","rank": "91","words": ["down","downs","downed","downing","downings"]
+} 
+
+ , 
+{ 
+"headWord": "draw","rank": "261","words": ["draw","draws","drew","drawing","drawn","drawed","drawings"]
+} 
+
+ , 
+{ 
+"headWord": "dream","rank": "608","words": ["dream","dreams","dreamed","dreaming","dreamings","dreamt"]
+} 
+
+ , 
+{ 
+"headWord": "dress","rank": "490","words": ["dress","dresses","dressed","dressing","dressings"]
+} 
+
+ , 
+{ 
+"headWord": "drink","rank": "366","words": ["drink","drinks","drank","drinking","drinkings"]
+} 
+
+ , 
+{ 
+"headWord": "drive","rank": "550","words": ["drive","drives","drove","driving","driven","drived","droves"]
+} 
+
+ , 
+{ 
+"headWord": "drop","rank": "765","words": ["drop","drops","dropped","dropping","droppings"]
+} 
+
+ , 
+{ 
+"headWord": "drum","rank": "794","words": ["drum","drums","drummed","drumming","drummings"]
+} 
+
+ , 
+{ 
+"headWord": "dry","rank": "795","words": ["dry","dries","dried","drying","drier","driest"]
+} 
+
+ , 
+{ 
+"headWord": "duck","rank": "337","words": ["duck","ducks","ducked","ducking","duckings"]
+} 
+
+ , 
+{ 
+"headWord": "during","rank": "560","words": "during"
+} 
+
+ , 
+{ 
+"headWord": "each","rank": "90","words": "each"
+} 
+
+ , 
+{ 
+"headWord": "ear","rank": "515","words": ["ear","ears","eared"]
+} 
+
+ , 
+{ 
+"headWord": "early","rank": "681","words": ["early","earlier","earliest"]
+} 
+
+ , 
+{ 
+"headWord": "earth","rank": "758","words": ["earth","earths","earthed","earthing","earthings"]
+} 
+
+ , 
+{ 
+"headWord": "easy","rank": "376","words": ["easy","easier","easiest"]
+} 
+
+ , 
+{ 
+"headWord": "eat","rank": "86","words": ["eat","eats","ate","eating","eaten"]
+} 
+
+ , 
+{ 
+"headWord": "egg","rank": "421","words": ["egg","eggs","egged","egging","eggings"]
+} 
+
+ , 
+{ 
+"headWord": "eight","rank": "440","words": ["eight","eights","eighth","eighths"]
+} 
+
+ , 
+{ 
+"headWord": "elephant","rank": "493","words": ["elephant","elephants"]
+} 
+
+ , 
+{ 
+"headWord": "else","rank": "495","words": "else"
+} 
+
+ , 
+{ 
+"headWord": "end","rank": "304","words": ["end","ends","ended","ending","endings"]
+} 
+
+ , 
+{ 
+"headWord": "energy","rank": "807","words": ["energy","energies"]
+} 
+
+ , 
+{ 
+"headWord": "enjoy","rank": "407","words": ["enjoy","enjoys","enjoyed","enjoying","enjoyings"]
+} 
+
+ , 
+{ 
+"headWord": "enough","rank": "342","words": "enough"
+} 
+
+ , 
+{ 
+"headWord": "even","rank": "248","words": ["even","evens","evened"]
+} 
+
+ , 
+{ 
+"headWord": "evening","rank": "653","words": ["evening","evenings"]
+} 
+
+ , 
+{ 
+"headWord": "event","rank": "783","words": ["event","events"]
+} 
+
+ , 
+{ 
+"headWord": "ever","rank": "341","words": "ever"
+} 
+
+ , 
+{ 
+"headWord": "every","rank": "204","words": "every"
+} 
+
+ , 
+{ 
+"headWord": "everybody","rank": "448","words": ["everybody","everybodies"]
+} 
+
+ , 
+{ 
+"headWord": "everyone","rank": "312","words": "everyone"
+} 
+
+ , 
+{ 
+"headWord": "everything","rank": "389","words": ["everything","everythings"]
+} 
+
+ , 
+{ 
+"headWord": "everywhere","rank": "774","words": "everywhere"
+} 
+
+ , 
+{ 
+"headWord": "example","rank": "295","words": ["example","examples"]
+} 
+
+ , 
+{ 
+"headWord": "excite","rank": "491","words": ["excite","excites","excited","exciting","excitings"]
+} 
+
+ , 
+{ 
+"headWord": "experience","rank": "700","words": ["experience","experiences","experienced","experiencing","experiencings"]
+} 
+
+ , 
+{ 
+"headWord": "explain","rank": "393","words": ["explain","explains","explained","explaining","explainings"]
+} 
+
+ , 
+{ 
+"headWord": "eye","rank": "193","words": ["eye","eyes","eyed","eyeing","eyeings"]
+} 
+
+ , 
+{ 
+"headWord": "face","rank": "211","words": ["face","faces","faced","facing","facings"]
+} 
+
+ , 
+{ 
+"headWord": "fact","rank": "603","words": ["fact","facts"]
+} 
+
+ , 
+{ 
+"headWord": "fall","rank": "209","words": ["fall","falls","fell","falling","fallen","falled"]
+} 
+
+ , 
+{ 
+"headWord": "family","rank": "173","words": ["family","families","familys"]
+} 
+
+ , 
+{ 
+"headWord": "famous","rank": "519","words": "famous"
+} 
+
+ , 
+{ 
+"headWord": "far","rank": "413","words": ["far","farther","farthest"]
+} 
+
+ , 
+{ 
+"headWord": "farm","rank": "370","words": ["farm","farms","farmed","farming","farmings"]
+} 
+
+ , 
+{ 
+"headWord": "farmer","rank": "571","words": ["farmer","farmers"]
+} 
+
+ , 
+{ 
+"headWord": "fast","rank": "230","words": ["fast","fasts","fasted","fasting","faster","fastest","fasters"]
+} 
+
+ , 
+{ 
+"headWord": "father","rank": "249","words": ["father","fathers","fathered","fathering","fatherings"]
+} 
+
+ , 
+{ 
+"headWord": "favorite","rank": "250","words": ["favorite","favorites","favourite","favourites"]
+} 
+
+ , 
+{ 
+"headWord": "feel","rank": "116","words": ["feel","feels","felt","feeled","feeling","feelings"]
+} 
+
+ , 
+{ 
+"headWord": "festival","rank": "730","words": ["festival","festivals"]
+} 
+
+ , 
+{ 
+"headWord": "few","rank": "285","words": ["few","fewer","fewest","fewers","fewests"]
+} 
+
+ , 
+{ 
+"headWord": "fight","rank": "430","words": ["fight","fights","fought","fighting","fightings"]
+} 
+
+ , 
+{ 
+"headWord": "figure","rank": "863","words": ["figure","figures","figured","figuring","figurings"]
+} 
+
+ , 
+{ 
+"headWord": "fill","rank": "788","words": ["fill","fills","filled","filling","fillings"]
+} 
+
+ , 
+{ 
+"headWord": "finally","rank": "743","words": "finally"
+} 
+
+ , 
+{ 
+"headWord": "find","rank": "72","words": ["find","finds","found","finding","finded","findings"]
+} 
+
+ , 
+{ 
+"headWord": "fine","rank": "586","words": ["fine","fines","fined","fining","finer","finest"]
+} 
+
+ , 
+{ 
+"headWord": "finger","rank": "390","words": ["finger","fingers","fingered","fingering","fingerings"]
+} 
+
+ , 
+{ 
+"headWord": "finish","rank": "452","words": ["finish","finishes","finished","finishing","finishings"]
+} 
+
+ , 
+{ 
+"headWord": "fire","rank": "431","words": ["fire","fires","fired","firing","firings"]
+} 
+
+ , 
+{ 
+"headWord": "first","rank": "121","words": ["first","firsts"]
+} 
+
+ , 
+{ 
+"headWord": "fish","rank": "245","words": ["fish","fishes","fished","fishing","fishings"]
+} 
+
+ , 
+{ 
+"headWord": "five","rank": "227","words": ["five","fives","fifth","fifthly","fifths"]
+} 
+
+ , 
+{ 
+"headWord": "flap","rank": "738","words": ["flap","flaps","flapped","flapping","flappings"]
+} 
+
+ , 
+{ 
+"headWord": "flashcard","rank": "555","words": ["flashcard","flashcards"]
+} 
+
+ , 
+{ 
+"headWord": "floor","rank": "564","words": ["floor","floors","floored","flooring","floorings"]
+} 
+
+ , 
+{ 
+"headWord": "flower","rank": "427","words": ["flower","flowers","flowered","flowering","flowerings"]
+} 
+
+ , 
+{ 
+"headWord": "fly","rank": "251","words": ["fly","flies","flew","flying","flown","flys"]
+} 
+
+ , 
+{ 
+"headWord": "follow","rank": "286","words": ["follow","follows","followed","following","followings"]
+} 
+
+ , 
+{ 
+"headWord": "food","rank": "119","words": ["food","foods"]
+} 
+
+ , 
+{ 
+"headWord": "foot","rank": "231","words": ["foot","foots","footed","footing","feet","footings"]
+} 
+
+ , 
+{ 
+"headWord": "for","rank": "20","words": "for"
+} 
+
+ , 
+{ 
+"headWord": "foreign","rank": "676","words": "foreign"
+} 
+
+ , 
+{ 
+"headWord": "forest","rank": "395","words": ["forest","forests","forested","foresting","forestings"]
+} 
+
+ , 
+{ 
+"headWord": "forget","rank": "548","words": ["forget","forgets","forgot","forgetting","forgotten"]
+} 
+
+ , 
+{ 
+"headWord": "form","rank": "596","words": ["form","forms","formed","forming","formings"]
+} 
+
+ , 
+{ 
+"headWord": "forward","rank": "844","words": ["forward","forwards","forwarded","forwarding","foreward","forewards","forewarded","forewarding","forewardings"]
+} 
+
+ , 
+{ 
+"headWord": "four","rank": "194","words": ["four","fours","fourth","fourths","fourthly"]
+} 
+
+ , 
+{ 
+"headWord": "free","rank": "621","words": ["free","frees","freed","freeing","freer","freest"]
+} 
+
+ , 
+{ 
+"headWord": "friend","rank": "85","words": ["friend","friends"]
+} 
+
+ , 
+{ 
+"headWord": "frog","rank": "605","words": ["frog","frogs"]
+} 
+
+ , 
+{ 
+"headWord": "from","rank": "42","words": "from"
+} 
+
+ , 
+{ 
+"headWord": "front","rank": "397","words": ["front","fronts","fronted","fronting","frontings"]
+} 
+
+ , 
+{ 
+"headWord": "fruit","rank": "567","words": ["fruit","fruits","fruited","fruiting","fruitings"]
+} 
+
+ , 
+{ 
+"headWord": "full","rank": "525","words": ["full","fulls","fulled","fulling","fuller","fullest"]
+} 
+
+ , 
+{ 
+"headWord": "fun","rank": "221","words": "fun"
+} 
+
+ , 
+{ 
+"headWord": "funny","rank": "798","words": ["funny","funnier","funniest"]
+} 
+
+ , 
+{ 
+"headWord": "future","rank": "616","words": ["future","futures"]
+} 
+
+ , 
+{ 
+"headWord": "game","rank": "188","words": ["game","games","gamed","gaming","gamings"]
+} 
+
+ , 
+{ 
+"headWord": "garden","rank": "534","words": ["garden","gardens","gardened","gardening","gardenings"]
+} 
+
+ , 
+{ 
+"headWord": "gasp","rank": "855","words": ["gasp","gasps","gasped","gasping","gaspings"]
+} 
+
+ , 
+{ 
+"headWord": "get","rank": "34","words": ["get","gets","got","getting","gotten","gettin","gotta"]
+} 
+
+ , 
+{ 
+"headWord": "giant","rank": "769","words": ["giant","giants"]
+} 
+
+ , 
+{ 
+"headWord": "giggle","rank": "647","words": ["giggle","giggles","giggled","giggling","gigglings"]
+} 
+
+ , 
+{ 
+"headWord": "girl","rank": "200","words": ["girl","girls"]
+} 
+
+ , 
+{ 
+"headWord": "give","rank": "101","words": ["give","gives","gave","giving","given","gived","giveing","giveth"]
+} 
+
+ , 
+{ 
+"headWord": "glass","rank": "663","words": ["glass","glasses","glassed","glassing","glassings"]
+} 
+
+ , 
+{ 
+"headWord": "go","rank": "24","words": ["go","goes","went","going","gone","goin","gonna","gunna","goings"]
+} 
+
+ , 
+{ 
+"headWord": "goat","rank": "740","words": ["goat","goats"]
+} 
+
+ , 
+{ 
+"headWord": "gold","rank": "756","words": ["gold","golds"]
+} 
+
+ , 
+{ 
+"headWord": "good","rank": "53","words": ["good","goodest","better","best"]
+} 
+
+ , 
+{ 
+"headWord": "goodbye","rank": "733","words": ["goodbye","goodbyes"]
+} 
+
+ , 
+{ 
+"headWord": "grandma","rank": "827","words": ["grandma","grandmas","gran","Grandma","Grandmas","Gran"]
+} 
+
+ , 
+{ 
+"headWord": "great","rank": "162","words": ["great","greater","greatest","greats"]
+} 
+
+ , 
+{ 
+"headWord": "green","rank": "326","words": ["green","greens","greened","greening","greener","greenest"]
+} 
+
+ , 
+{ 
+"headWord": "ground","rank": "404","words": ["ground","grounds","grounded","grounding","groundings"]
+} 
+
+ , 
+{ 
+"headWord": "group","rank": "252","words": ["group","groups","grouped","grouping","groupings"]
+} 
+
+ , 
+{ 
+"headWord": "grow","rank": "238","words": ["grow","grows","grew","growing","grown","growed"]
+} 
+
+ , 
+{ 
+"headWord": "guess","rank": "460","words": ["guess","guesses","guessed","guessing","guessings"]
+} 
+
+ , 
+{ 
+"headWord": "gun","rank": "762","words": ["gun","guns","gunned","gunning","gunnings"]
+} 
+
+ , 
+{ 
+"headWord": "guy","rank": "684","words": ["guy","guys","guyed","guying","guyings"]
+} 
+
+ , 
+{ 
+"headWord": "hair","rank": "299","words": ["hair","hairs","haired"]
+} 
+
+ , 
+{ 
+"headWord": "half","rank": "614","words": ["half","halves","halfs","halfed","halfing","halfings","halved","halving","halvings"]
+} 
+
+ , 
+{ 
+"headWord": "hand","rank": "135","words": ["hand","hands","handed","handing","handings"]
+} 
+
+ , 
+{ 
+"headWord": "hang","rank": "704","words": ["hang","hangs","hung","hanging","hanged","hangings"]
+} 
+
+ , 
+{ 
+"headWord": "happen","rank": "234","words": ["happen","happens","happened","happening","happenings"]
+} 
+
+ , 
+{ 
+"headWord": "happy","rank": "109","words": ["happy","happier","happiest"]
+} 
+
+ , 
+{ 
+"headWord": "hard","rank": "266","words": ["hard","harder","hardest"]
+} 
+
+ , 
+{ 
+"headWord": "hat","rank": "432","words": ["hat","hats","hatted","hatting","hattings"]
+} 
+
+ , 
+{ 
+"headWord": "have","rank": "14","words": ["have","haven","ve","has","hasn","had","hadn","d","having","hafta","havings","haves"]
+} 
+
+ , 
+{ 
+"headWord": "he","rank": "8","words": ["he","his","him"]
+} 
+
+ , 
+{ 
+"headWord": "head","rank": "187","words": ["head","heads","headed","heading","headings"]
+} 
+
+ , 
+{ 
+"headWord": "healthy","rank": "629","words": ["healthy","healthier","healthiest"]
+} 
+
+ , 
+{ 
+"headWord": "hear","rank": "151","words": ["hear","hears","heard","hearing","hearings"]
+} 
+
+ , 
+{ 
+"headWord": "heart","rank": "566","words": ["heart","hearts","hearted"]
+} 
+
+ , 
+{ 
+"headWord": "heavy","rank": "750","words": ["heavy","heavies","heavier","heaviest"]
+} 
+
+ , 
+{ 
+"headWord": "hello","rank": "473","words": "hello"
+} 
+
+ , 
+{ 
+"headWord": "help","rank": "75","words": ["help","helps","helped","helping","helpings"]
+} 
+
+ , 
+{ 
+"headWord": "here","rank": "60","words": "here"
+} 
+
+ , 
+{ 
+"headWord": "hey","rank": "446","words": "hey"
+} 
+
+ , 
+{ 
+"headWord": "hi","rank": "489","words": "hi"
+} 
+
+ , 
+{ 
+"headWord": "hide","rank": "405","words": ["hide","hides","hid","hiding","hidden"]
+} 
+
+ , 
+{ 
+"headWord": "high","rank": "276","words": ["high","higher","highest","highs"]
+} 
+
+ , 
+{ 
+"headWord": "hill","rank": "785","words": ["hill","hills","hilled","hilling","hillings"]
+} 
+
+ , 
+{ 
+"headWord": "himself","rank": "634","words": "himself"
+} 
+
+ , 
+{ 
+"headWord": "hit","rank": "518","words": ["hit","hits","hitted","hitting","hittings"]
+} 
+
+ , 
+{ 
+"headWord": "hold","rank": "207","words": ["hold","holds","held","holding","holded","holdings"]
+} 
+
+ , 
+{ 
+"headWord": "hole","rank": "612","words": ["hole","holes","holed","holing","holings"]
+} 
+
+ , 
+{ 
+"headWord": "home","rank": "148","words": ["home","homes","homed","homing","homings"]
+} 
+
+ , 
+{ 
+"headWord": "homework","rank": "871","words": ["homework","homeworks"]
+} 
+
+ , 
+{ 
+"headWord": "hop","rank": "651","words": ["hop","hops","hopped","hopping","hoppings"]
+} 
+
+ , 
+{ 
+"headWord": "hope","rank": "433","words": ["hope","hopes","hoped","hoping","hopings"]
+} 
+
+ , 
+{ 
+"headWord": "horse","rank": "294","words": ["horse","horses","horsed","horsing","horsings"]
+} 
+
+ , 
+{ 
+"headWord": "hot","rank": "344","words": ["hot","hots","hotted","hotting","hotter","hottest"]
+} 
+
+ , 
+{ 
+"headWord": "hour","rank": "425","words": ["hour","hours"]
+} 
+
+ , 
+{ 
+"headWord": "house","rank": "137","words": ["house","houses","housed","housing","housings"]
+} 
+
+ , 
+{ 
+"headWord": "how","rank": "49","words": ["how","How"]
+} 
+
+ , 
+{ 
+"headWord": "however","rank": "335","words": "however"
+} 
+
+ , 
+{ 
+"headWord": "huge","rank": "686","words": ["huge","huger","hugest"]
+} 
+
+ , 
+{ 
+"headWord": "human","rank": "710","words": ["human","humans"]
+} 
+
+ , 
+{ 
+"headWord": "hundred","rank": "693","words": ["hundred","hundreds"]
+} 
+
+ , 
+{ 
+"headWord": "hungry","rank": "543","words": ["hungry","hungrier","hungriest"]
+} 
+
+ , 
+{ 
+"headWord": "hurrah","rank": "818","words": ["hurrah","hurrahs"]
+} 
+
+ , 
+{ 
+"headWord": "hurry","rank": "694","words": ["hurry","hurries","hurried","hurrying","hurryings"]
+} 
+
+ , 
+{ 
+"headWord": "hurt","rank": "511","words": ["hurt","hurts","hurted","hurting","hurtings"]
+} 
+
+ , 
+{ 
+"headWord": "I","rank": "3","words": ["I","me","my","mine"]
+} 
+
+ , 
+{ 
+"headWord": "ice","rank": "631","words": ["ice","ices","iced"]
+} 
+
+ , 
+{ 
+"headWord": "idea","rank": "277","words": ["idea","ideas"]
+} 
+
+ , 
+{ 
+"headWord": "if","rank": "55","words": ["if","ifs"]
+} 
+
+ , 
+{ 
+"headWord": "imagine","rank": "656","words": ["imagine","imagines","imagined","imagining","imaginings"]
+} 
+
+ , 
+{ 
+"headWord": "important","rank": "265","words": "important"
+} 
+
+ , 
+{ 
+"headWord": "in","rank": "11","words": ["in","ins"]
+} 
+
+ , 
+{ 
+"headWord": "include","rank": "637","words": ["include","includes","included","including","includings"]
+} 
+
+ , 
+{ 
+"headWord": "information","rank": "486","words": ["information","informations"]
+} 
+
+ , 
+{ 
+"headWord": "inside","rank": "374","words": ["inside","insides"]
+} 
+
+ , 
+{ 
+"headWord": "instruction","rank": "472","words": ["instruction","instructions"]
+} 
+
+ , 
+{ 
+"headWord": "interest","rank": "325","words": ["interest","interests","interested","interesting","interestings"]
+} 
+
+ , 
+{ 
+"headWord": "into","rank": "87","words": "into"
+} 
+
+ , 
+{ 
+"headWord": "island","rank": "628","words": ["island","islands","islanded","islanding","islandings"]
+} 
+
+ , 
+{ 
+"headWord": "it","rank": "9","words": ["it","its"]
+} 
+
+ , 
+{ 
+"headWord": "item","rank": "498","words": ["item","items"]
+} 
+
+ , 
+{ 
+"headWord": "job","rank": "292","words": ["job","jobs","jobbing","jobbings"]
+} 
+
+ , 
+{ 
+"headWord": "join","rank": "660","words": ["join","joins","joined","joining","joinings"]
+} 
+
+ , 
+{ 
+"headWord": "juice","rank": "808","words": ["juice","juices","juiceed","juiceing","juiceings"]
+} 
+
+ , 
+{ 
+"headWord": "jump","rank": "180","words": ["jump","jumps","jumped","jumping","jumpings"]
+} 
+
+ , 
+{ 
+"headWord": "just","rank": "79","words": "just"
+} 
+
+ , 
+{ 
+"headWord": "keep","rank": "205","words": ["keep","keeps","keeped","keeping","kept"]
+} 
+
+ , 
+{ 
+"headWord": "kid","rank": "768","words": ["kid","kids","kidded","kidding","kiddings"]
+} 
+
+ , 
+{ 
+"headWord": "kill","rank": "355","words": ["kill","kills","killed","killing","killings"]
+} 
+
+ , 
+{ 
+"headWord": "kind","rank": "206","words": ["kind","kinds","kinda","kinder","kindest"]
+} 
+
+ , 
+{ 
+"headWord": "king","rank": "468","words": ["king","kings"]
+} 
+
+ , 
+{ 
+"headWord": "kiss","rank": "842","words": ["kiss","kisses","kissed","kissing","kissings"]
+} 
+
+ , 
+{ 
+"headWord": "kitchen","rank": "645","words": ["kitchen","kitchens"]
+} 
+
+ , 
+{ 
+"headWord": "kite","rank": "582","words": ["kite","kites"]
+} 
+
+ , 
+{ 
+"headWord": "knee","rank": "617","words": ["knee","knees","kneed","kneeing","kneeings"]
+} 
+
+ , 
+{ 
+"headWord": "knock","rank": "545","words": ["knock","knocks","knocked","knocking","knockings"]
+} 
+
+ , 
+{ 
+"headWord": "know","rank": "45","words": ["know","knows","knew","knowing","known","knowed","knowin"]
+} 
+
+ , 
+{ 
+"headWord": "lady","rank": "792","words": ["lady","ladies","ladys"]
+} 
+
+ , 
+{ 
+"headWord": "land","rank": "394","words": ["land","lands","landed","landing","landings"]
+} 
+
+ , 
+{ 
+"headWord": "language","rank": "293","words": ["language","languages"]
+} 
+
+ , 
+{ 
+"headWord": "large","rank": "272","words": ["large","larger","largest"]
+} 
+
+ , 
+{ 
+"headWord": "last","rank": "246","words": ["last","lasts","lasted","lasting","lastings"]
+} 
+
+ , 
+{ 
+"headWord": "late","rank": "218","words": ["late","later","latest"]
+} 
+
+ , 
+{ 
+"headWord": "laugh","rank": "96","words": ["laugh","laughs","laughed","laughing","laughings"]
+} 
+
+ , 
+{ 
+"headWord": "lay","rank": "836","words": ["lay","lays","laid","laying","layings"]
+} 
+
+ , 
+{ 
+"headWord": "lead","rank": "718","words": ["lead","leads","led","leading","leaded"]
+} 
+
+ , 
+{ 
+"headWord": "learn","rank": "172","words": ["learn","learns","learned","learning","learnt","learnings"]
+} 
+
+ , 
+{ 
+"headWord": "leave","rank": "267","words": ["leave","leaves","leaved","leaving","leavings"]
+} 
+
+ , 
+{ 
+"headWord": "left","rank": "219","words": ["left","lefts"]
+} 
+
+ , 
+{ 
+"headWord": "leg","rank": "357","words": ["leg","legs","legged","legging","leggings"]
+} 
+
+ , 
+{ 
+"headWord": "lesson","rank": "461","words": ["lesson","lessons"]
+} 
+
+ , 
+{ 
+"headWord": "let","rank": "108","words": ["let","lets","letted","letting","lemme","lettings"]
+} 
+
+ , 
+{ 
+"headWord": "letter","rank": "127","words": ["letter","letters","lettering","letterings","lettered"]
+} 
+
+ , 
+{ 
+"headWord": "lie","rank": "661","words": ["lie","lies","lied","lying","lain","lieing","lieings"]
+} 
+
+ , 
+{ 
+"headWord": "life","rank": "259","words": ["life","lifes"]
+} 
+
+ , 
+{ 
+"headWord": "light","rank": "313","words": ["light","lights","lighted","lit","lighting","lightest"]
+} 
+
+ , 
+{ 
+"headWord": "like","rank": "31","words": ["like","likes","liked","liking","likings"]
+} 
+
+ , 
+{ 
+"headWord": "line","rank": "281","words": ["line","lines","lined","lining","linings"]
+} 
+
+ , 
+{ 
+"headWord": "lion","rank": "745","words": ["lion","lions"]
+} 
+
+ , 
+{ 
+"headWord": "list","rank": "828","words": ["list","lists","listed","listing","listings"]
+} 
+
+ , 
+{ 
+"headWord": "listen","rank": "178","words": ["listen","listens","listened","listening","listenings"]
+} 
+
+ , 
+{ 
+"headWord": "little","rank": "76","words": ["little","littler","littlest"]
+} 
+
+ , 
+{ 
+"headWord": "live","rank": "102","words": ["live","lives","lived","living","livings"]
+} 
+
+ , 
+{ 
+"headWord": "long","rank": "132","words": ["long","longs","longed","longing","longer","longest","longings"]
+} 
+
+ , 
+{ 
+"headWord": "look","rank": "44","words": ["look","looks","looked","looking","lookin"]
+} 
+
+ , 
+{ 
+"headWord": "lose","rank": "420","words": ["lose","loses","lost","losing","losings"]
+} 
+
+ , 
+{ 
+"headWord": "lot","rank": "143","words": ["lot","lots","lotta"]
+} 
+
+ , 
+{ 
+"headWord": "loud","rank": "639","words": ["loud","louder","loudest"]
+} 
+
+ , 
+{ 
+"headWord": "love","rank": "89","words": ["love","loves","loved","loving","lovings"]
+} 
+
+ , 
+{ 
+"headWord": "low","rank": "668","words": ["low","lows","lowed","lowing","lower","lowest","lowers","lowered","lowering","lowerings"]
+} 
+
+ , 
+{ 
+"headWord": "lunch","rank": "538","words": ["lunch","lunches","lunched","lunching","lunchings"]
+} 
+
+ , 
+{ 
+"headWord": "machine","rank": "638","words": ["machine","machines","machined","machining","machinings"]
+} 
+
+ , 
+{ 
+"headWord": "magic","rank": "588","words": ["magic","magics"]
+} 
+
+ , 
+{ 
+"headWord": "make","rank": "38","words": ["make","makes","made","making","maked","makeing","maketh","makeings"]
+} 
+
+ , 
+{ 
+"headWord": "man","rank": "71","words": ["man","mans","manned","manning","men","mens"]
+} 
+
+ , 
+{ 
+"headWord": "many","rank": "92","words": "many"
+} 
+
+ , 
+{ 
+"headWord": "map","rank": "804","words": ["map","maps","mapped","mapping","mappings"]
+} 
+
+ , 
+{ 
+"headWord": "march","rank": "805","words": ["march","marches","marched","marching","marchings"]
+} 
+
+ , 
+{ 
+"headWord": "marry","rank": "572","words": ["marry","marries","married","marrying","marryed"]
+} 
+
+ , 
+{ 
+"headWord": "match","rank": "537","words": ["match","matches","matched","matching","matchings"]
+} 
+
+ , 
+{ 
+"headWord": "material","rank": "838","words": ["material","materials"]
+} 
+
+ , 
+{ 
+"headWord": "matter","rank": "746","words": ["matter","matters","mattered","mattering","matterings"]
+} 
+
+ , 
+{ 
+"headWord": "may","rank": "280","words": ["may","mayn"]
+} 
+
+ , 
+{ 
+"headWord": "maybe","rank": "353","words": "maybe"
+} 
+
+ , 
+{ 
+"headWord": "mean","rank": "182","words": ["mean","means","meaned","meaning","meant","meanings","meaner","meanest"]
+} 
+
+ , 
+{ 
+"headWord": "meet","rank": "233","words": ["meet","meets","meeted","meeting","met","meetings"]
+} 
+
+ , 
+{ 
+"headWord": "member","rank": "753","words": ["member","members","membered","membering","memberings"]
+} 
+
+ , 
+{ 
+"headWord": "meter","rank": "782","words": ["meter","meters","metered","metering","metre","metres"]
+} 
+
+ , 
+{ 
+"headWord": "middle","rank": "688","words": ["middle","middles","middled","middling","middlings"]
+} 
+
+ , 
+{ 
+"headWord": "might","rank": "485","words": ["might","mightn","mighta"]
+} 
+
+ , 
+{ 
+"headWord": "milk","rank": "478","words": ["milk","milks","milked","milking","milkings"]
+} 
+
+ , 
+{ 
+"headWord": "mind","rank": "620","words": ["mind","minds","minded","minding","mindings"]
+} 
+
+ , 
+{ 
+"headWord": "minute","rank": "363","words": ["minute","minutes","minuted","minuting","minutings"]
+} 
+
+ , 
+{ 
+"headWord": "miss","rank": "574","words": ["miss","misses","missed","missing","missings"]
+} 
+
+ , 
+{ 
+"headWord": "mister","rank": "103","words": ["mister","misters","mr","Mister","Misters","Mr"]
+} 
+
+ , 
+{ 
+"headWord": "model","rank": "622","words": ["model","models","modeled","modeling","modelled","modelling","modellings"]
+} 
+
+ , 
+{ 
+"headWord": "mom","rank": "232","words": ["mom","moms","mommy","mommies","Mom","Moms","Mommy","Mommies"]
+} 
+
+ , 
+{ 
+"headWord": "moment","rank": "573","words": ["moment","moments"]
+} 
+
+ , 
+{ 
+"headWord": "money","rank": "226","words": ["money","moneys"]
+} 
+
+ , 
+{ 
+"headWord": "monkey","rank": "488","words": ["monkey","monkeys","monkeyed","monkeying","monkeyings"]
+} 
+
+ , 
+{ 
+"headWord": "monster","rank": "343","words": ["monster","monsters"]
+} 
+
+ , 
+{ 
+"headWord": "month","rank": "544","words": ["month","months"]
+} 
+
+ , 
+{ 
+"headWord": "moon","rank": "657","words": ["moon","moons","mooned","mooning","moonings"]
+} 
+
+ , 
+{ 
+"headWord": "more","rank": "80","words": "more"
+} 
+
+ , 
+{ 
+"headWord": "morning","rank": "268","words": ["morning","mornings","mornin"]
+} 
+
+ , 
+{ 
+"headWord": "most","rank": "208","words": "most"
+} 
+
+ , 
+{ 
+"headWord": "mother","rank": "201","words": ["mother","mothers","mothered","mothering","motherings","Mother"]
+} 
+
+ , 
+{ 
+"headWord": "mountain","rank": "402","words": ["mountain","mountains"]
+} 
+
+ , 
+{ 
+"headWord": "mouse","rank": "641","words": ["mouse","mouses","mice"]
+} 
+
+ , 
+{ 
+"headWord": "mouth","rank": "509","words": ["mouth","mouths","mouthed","mouthing","mouthings"]
+} 
+
+ , 
+{ 
+"headWord": "move","rank": "161","words": ["move","moves","moved","moving","movings"]
+} 
+
+ , 
+{ 
+"headWord": "movie","rank": "554","words": ["movie","movies"]
+} 
+
+ , 
+{ 
+"headWord": "much","rank": "163","words": "much"
+} 
+
+ , 
+{ 
+"headWord": "museum","rank": "744","words": ["museum","museums"]
+} 
+
+ , 
+{ 
+"headWord": "music","rank": "84","words": ["music","musics"]
+} 
+
+ , 
+{ 
+"headWord": "must","rank": "171","words": ["must","mustn","musta"]
+} 
+
+ , 
+{ 
+"headWord": "myself","rank": "724","words": "myself"
+} 
+
+ , 
+{ 
+"headWord": "name","rank": "122","words": ["name","names","named","naming","namings"]
+} 
+
+ , 
+{ 
+"headWord": "near","rank": "334","words": ["near","nears","neared","nearing","nearer","nearest"]
+} 
+
+ , 
+{ 
+"headWord": "need","rank": "107","words": ["need","needs","needed","needing","needn"]
+} 
+
+ , 
+{ 
+"headWord": "never","rank": "220","words": ["never","nevers"]
+} 
+
+ , 
+{ 
+"headWord": "new","rank": "144","words": ["new","newer","newest"]
+} 
+
+ , 
+{ 
+"headWord": "news","rank": "772","words": "news"
+} 
+
+ , 
+{ 
+"headWord": "newspaper","rank": "755","words": ["newspaper","newspapers"]
+} 
+
+ , 
+{ 
+"headWord": "next","rank": "140","words": "next"
+} 
+
+ , 
+{ 
+"headWord": "nice","rank": "298","words": ["nice","nicer","nicest"]
+} 
+
+ , 
+{ 
+"headWord": "night","rank": "217","words": ["night","nights","nite","nites"]
+} 
+
+ , 
+{ 
+"headWord": "nine","rank": "576","words": ["nine","nines","ninth","ninths"]
+} 
+
+ , 
+{ 
+"headWord": "no","rank": "65","words": ["no","nos"]
+} 
+
+ , 
+{ 
+"headWord": "noise","rank": "624","words": ["noise","noises"]
+} 
+
+ , 
+{ 
+"headWord": "nose","rank": "503","words": ["nose","noses","nosed","nosing","nosings"]
+} 
+
+ , 
+{ 
+"headWord": "not","rank": "15","words": ["not","t","nots"]
+} 
+
+ , 
+{ 
+"headWord": "note","rank": "791","words": ["note","notes","noted","noting","notings"]
+} 
+
+ , 
+{ 
+"headWord": "nothing","rank": "457","words": ["nothing","nothin"]
+} 
+
+ , 
+{ 
+"headWord": "notice","rank": "857","words": ["notice","notices","noticed","noticing","noticings"]
+} 
+
+ , 
+{ 
+"headWord": "now","rank": "81","words": "now"
+} 
+
+ , 
+{ 
+"headWord": "number","rank": "168","words": ["number","numbers","numbered","numbering","numberings"]
+} 
+
+ , 
+{ 
+"headWord": "object","rank": "475","words": ["object","objects","objected","objecting","objectings"]
+} 
+
+ , 
+{ 
+"headWord": "ocean","rank": "671","words": ["ocean","oceans"]
+} 
+
+ , 
+{ 
+"headWord": "o'clock","rank": "723","words": "o'clock"
+} 
+
+ , 
+{ 
+"headWord": "of","rank": "10","words": "of"
+} 
+
+ , 
+{ 
+"headWord": "off","rank": "214","words": ["off","offs","offed","offing","offings"]
+} 
+
+ , 
+{ 
+"headWord": "office","rank": "747","words": ["office","offices"]
+} 
+
+ , 
+{ 
+"headWord": "often","rank": "307","words": "often"
+} 
+
+ , 
+{ 
+"headWord": "okay","rank": "323","words": ["okay","okays","okayed","okaying","ok"]
+} 
+
+ , 
+{ 
+"headWord": "old","rank": "129","words": ["old","older","oldest","olds"]
+} 
+
+ , 
+{ 
+"headWord": "on","rank": "21","words": "on"
+} 
+
+ , 
+{ 
+"headWord": "once","rank": "521","words": ["once","onces"]
+} 
+
+ , 
+{ 
+"headWord": "one","rank": "37","words": ["one","ones"]
+} 
+
+ , 
+{ 
+"headWord": "only","rank": "160","words": "only"
+} 
+
+ , 
+{ 
+"headWord": "onto","rank": "781","words": "onto"
+} 
+
+ , 
+{ 
+"headWord": "ooh","rank": "479","words": ["ooh","oohs","oohed","oohing","oohings"]
+} 
+
+ , 
+{ 
+"headWord": "open","rank": "181","words": ["open","opens","opened","opening","openings"]
+} 
+
+ , 
+{ 
+"headWord": "optional","rank": "699","words": ["optional","optionals"]
+} 
+
+ , 
+{ 
+"headWord": "or","rank": "40","words": "or"
+} 
+
+ , 
+{ 
+"headWord": "orange","rank": "450","words": ["orange","oranges"]
+} 
+
+ , 
+{ 
+"headWord": "order","rank": "436","words": ["order","orders","ordered","ordering","orderings"]
+} 
+
+ , 
+{ 
+"headWord": "other","rank": "69","words": ["other","others"]
+} 
+
+ , 
+{ 
+"headWord": "out","rank": "56","words": ["out","outs","outed","outing","outings"]
+} 
+
+ , 
+{ 
+"headWord": "outside","rank": "400","words": ["outside","outsides"]
+} 
+
+ , 
+{ 
+"headWord": "over","rank": "120","words": ["over","overs"]
+} 
+
+ , 
+{ 
+"headWord": "own","rank": "316","words": ["own","owns","owned","owning","ownings"]
+} 
+
+ , 
+{ 
+"headWord": "page","rank": "256","words": ["page","pages","paged","paging","pagings"]
+} 
+
+ , 
+{ 
+"headWord": "paint","rank": "289","words": ["paint","paints","painted","painting","paintings"]
+} 
+
+ , 
+{ 
+"headWord": "pair","rank": "296","words": ["pair","pairs","paired","pairing","pairings"]
+} 
+
+ , 
+{ 
+"headWord": "pant","rank": "806","words": ["pant","pants","panted","panting","pantings"]
+} 
+
+ , 
+{ 
+"headWord": "paper","rank": "274","words": ["paper","papers","papered","papering","paperings"]
+} 
+
+ , 
+{ 
+"headWord": "paragraph","rank": "528","words": ["paragraph","paragraphs","paragraphed","paragraphing","paragraphings"]
+} 
+
+ , 
+{ 
+"headWord": "parent","rank": "517","words": ["parent","parents","parented","parenting","parentings"]
+} 
+
+ , 
+{ 
+"headWord": "park","rank": "360","words": ["park","parks","parked","parking","parkings"]
+} 
+
+ , 
+{ 
+"headWord": "part","rank": "210","words": ["part","parts","parted","parting","partings"]
+} 
+
+ , 
+{ 
+"headWord": "partner","rank": "516","words": ["partner","partners","partnered","partnering","partnerings"]
+} 
+
+ , 
+{ 
+"headWord": "party","rank": "470","words": ["party","parties","partied","partying","partys"]
+} 
+
+ , 
+{ 
+"headWord": "pass","rank": "665","words": ["pass","passes","passed","passing","passings"]
+} 
+
+ , 
+{ 
+"headWord": "past","rank": "474","words": "past"
+} 
+
+ , 
+{ 
+"headWord": "pause","rank": "731","words": ["pause","pauses","paused","pausing","pausings"]
+} 
+
+ , 
+{ 
+"headWord": "pay","rank": "669","words": ["pay","pays","paid","payed","paying","payings"]
+} 
+
+ , 
+{ 
+"headWord": "peek","rank": "874","words": ["peek","peeks","peeked","peeking","peekings"]
+} 
+
+ , 
+{ 
+"headWord": "pen","rank": "796","words": ["pen","pens","penned","penning","pennings"]
+} 
+
+ , 
+{ 
+"headWord": "pencil","rank": "429","words": ["pencil","pencils","pencilled","pencilling","pencillings","penciled","penciling","pencilings"]
+} 
+
+ , 
+{ 
+"headWord": "penguin","rank": "861","words": ["penguin","penguins"]
+} 
+
+ , 
+{ 
+"headWord": "people","rank": "57","words": ["people","peoples","peopled","peopling","peoplings"]
+} 
+
+ , 
+{ 
+"headWord": "perfect","rank": "716","words": ["perfect","perfects","perfected","perfecting","perfectings"]
+} 
+
+ , 
+{ 
+"headWord": "perhaps","rank": "734","words": "perhaps"
+} 
+
+ , 
+{ 
+"headWord": "person","rank": "279","words": ["person","persons"]
+} 
+
+ , 
+{ 
+"headWord": "pet","rank": "709","words": ["pet","pets","petted","petting","pettings"]
+} 
+
+ , 
+{ 
+"headWord": "phone","rank": "672","words": ["phone","phones","phoned","phoning","phonings"]
+} 
+
+ , 
+{ 
+"headWord": "photo","rank": "175","words": ["photo","photos"]
+} 
+
+ , 
+{ 
+"headWord": "pick","rank": "481","words": ["pick","picks","picked","picking","pickings"]
+} 
+
+ , 
+{ 
+"headWord": "picture","rank": "115","words": ["picture","pictures","pictured","picturing","picturings"]
+} 
+
+ , 
+{ 
+"headWord": "piece","rank": "322","words": ["piece","pieces","pieced","piecing","piecings"]
+} 
+
+ , 
+{ 
+"headWord": "pig","rank": "692","words": ["pig","pigs","pigged","pigging","piggings"]
+} 
+
+ , 
+{ 
+"headWord": "pizza","rank": "812","words": ["pizza","pizzas"]
+} 
+
+ , 
+{ 
+"headWord": "place","rank": "138","words": ["place","places","placed","placing","placings"]
+} 
+
+ , 
+{ 
+"headWord": "plan","rank": "416","words": ["plan","plans","planned","planning","plannings"]
+} 
+
+ , 
+{ 
+"headWord": "plane","rank": "695","words": ["plane","planes","planed","planing","planings"]
+} 
+
+ , 
+{ 
+"headWord": "plant","rank": "328","words": ["plant","plants","planted","planting","plantings"]
+} 
+
+ , 
+{ 
+"headWord": "play","rank": "64","words": ["play","plays","played","playing","playings"]
+} 
+
+ , 
+{ 
+"headWord": "player","rank": "829","words": ["player","players"]
+} 
+
+ , 
+{ 
+"headWord": "please","rank": "199","words": ["please","pleases","pleased","pleasing","pleasings"]
+} 
+
+ , 
+{ 
+"headWord": "pocket","rank": "865","words": ["pocket","pockets","pocketed","pocketing","pocketings"]
+} 
+
+ , 
+{ 
+"headWord": "point","rank": "147","words": ["point","points","pointed","pointing","pointings"]
+} 
+
+ , 
+{ 
+"headWord": "police","rank": "501","words": ["police","polices","policed","policing","policings"]
+} 
+
+ , 
+{ 
+"headWord": "poor","rank": "615","words": ["poor","poorer","poorest"]
+} 
+
+ , 
+{ 
+"headWord": "popular","rank": "784","words": ["popular","populars"]
+} 
+
+ , 
+{ 
+"headWord": "possible","rank": "841","words": ["possible","possibles"]
+} 
+
+ , 
+{ 
+"headWord": "potato","rank": "592","words": ["potato","potatoes","potatos"]
+} 
+
+ , 
+{ 
+"headWord": "power","rank": "714","words": ["power","powers","powered","powering","powerings"]
+} 
+
+ , 
+{ 
+"headWord": "practice","rank": "418","words": ["practice","practices","practiced","practicing","practise","practised","practises","practising","practisings"]
+} 
+
+ , 
+{ 
+"headWord": "prepare","rank": "786","words": ["prepare","prepares","prepared","preparing","preparings"]
+} 
+
+ , 
+{ 
+"headWord": "present","rank": "464","words": ["present","presents","presented","presenting","presentings"]
+} 
+
+ , 
+{ 
+"headWord": "pretend","rank": "604","words": ["pretend","pretends","pretended","pretending","pretendings"]
+} 
+
+ , 
+{ 
+"headWord": "pretty","rank": "648","words": ["pretty","pretties","prettyed","prettying","prettier","prettiest"]
+} 
+
+ , 
+{ 
+"headWord": "probably","rank": "834","words": "probably"
+} 
+
+ , 
+{ 
+"headWord": "problem","rank": "361","words": ["problem","problems"]
+} 
+
+ , 
+{ 
+"headWord": "program","rank": "770","words": ["program","programs","programed","programing","programme","programmes","programmed","programming","programmings"]
+} 
+
+ , 
+{ 
+"headWord": "promise","rank": "822","words": ["promise","promises","promised","promising","promisings"]
+} 
+
+ , 
+{ 
+"headWord": "protect","rank": "707","words": ["protect","protects","protected","protecting","protectings"]
+} 
+
+ , 
+{ 
+"headWord": "provide","rank": "763","words": ["provide","provides","provided","providing","providings"]
+} 
+
+ , 
+{ 
+"headWord": "pull","rank": "480","words": ["pull","pulls","pulled","pulling","pullings"]
+} 
+
+ , 
+{ 
+"headWord": "purple","rank": "846","words": ["purple","purples","purpled","purpling","purplest"]
+} 
+
+ , 
+{ 
+"headWord": "push","rank": "690","words": ["push","pushes","pushed","pushing","pushings"]
+} 
+
+ , 
+{ 
+"headWord": "put","rank": "123","words": ["put","puts","putted","putting","puttings"]
+} 
+
+ , 
+{ 
+"headWord": "quack","rank": "595","words": ["quack","quacks","quacked","quacking","quackings"]
+} 
+
+ , 
+{ 
+"headWord": "question","rank": "145","words": ["question","questions","questioned","questioning","questionings"]
+} 
+
+ , 
+{ 
+"headWord": "quickly","rank": "392","words": "quickly"
+} 
+
+ , 
+{ 
+"headWord": "quiet","rank": "677","words": ["quiet","quiets","quieted","quieting","quieter","quietest"]
+} 
+
+ , 
+{ 
+"headWord": "quite","rank": "856","words": "quite"
+} 
+
+ , 
+{ 
+"headWord": "race","rank": "513","words": ["race","races","raced","racing","racings"]
+} 
+
+ , 
+{ 
+"headWord": "rain","rank": "367","words": ["rain","rains","rained","raining","rainings"]
+} 
+
+ , 
+{ 
+"headWord": "raise","rank": "727","words": ["raise","raises","raised","raising","raisings"]
+} 
+
+ , 
+{ 
+"headWord": "reach","rank": "590","words": ["reach","reaches","reached","reaching","reachings"]
+} 
+
+ , 
+{ 
+"headWord": "read","rank": "104","words": ["read","reads","readed","reading","readings"]
+} 
+
+ , 
+{ 
+"headWord": "ready","rank": "257","words": ["ready","readies","readied","readyed","readying","readyings","readier","readiest"]
+} 
+
+ , 
+{ 
+"headWord": "real","rank": "465","words": ["real","realer"]
+} 
+
+ , 
+{ 
+"headWord": "realize","rank": "835","words": ["realize","realizes","realized","realizing","realise","realises","realised","realising","realisings"]
+} 
+
+ , 
+{ 
+"headWord": "really","rank": "128","words": "really"
+} 
+
+ , 
+{ 
+"headWord": "reason","rank": "790","words": ["reason","reasons","reasoned","reasoning","reasonings"]
+} 
+
+ , 
+{ 
+"headWord": "red","rank": "244","words": ["red","reds","redded","redding","redder","reddest"]
+} 
+
+ , 
+{ 
+"headWord": "remember","rank": "340","words": ["remember","remembers","remembered","remembering","rememberings"]
+} 
+
+ , 
+{ 
+"headWord": "repeat","rank": "305","words": ["repeat","repeats","repeated","repeating","repeatings"]
+} 
+
+ , 
+{ 
+"headWord": "reply","rank": "666","words": ["reply","replies","replied","replying","replyed"]
+} 
+
+ , 
+{ 
+"headWord": "report","rank": "813","words": ["report","reports","reported","reporting","reportings"]
+} 
+
+ , 
+{ 
+"headWord": "rest","rank": "562","words": ["rest","rests","rested","resting","restings"]
+} 
+
+ , 
+{ 
+"headWord": "restaurant","rank": "685","words": ["restaurant","restaurants"]
+} 
+
+ , 
+{ 
+"headWord": "return","rank": "619","words": ["return","returns","returned","returning","returnings"]
+} 
+
+ , 
+{ 
+"headWord": "review","rank": "777","words": ["review","reviews","reviewed","reviewing","reviewings"]
+} 
+
+ , 
+{ 
+"headWord": "rice","rank": "708","words": ["rice","rices"]
+} 
+
+ , 
+{ 
+"headWord": "rich","rank": "678","words": ["rich","richer","richest"]
+} 
+
+ , 
+{ 
+"headWord": "ride","rank": "327","words": ["ride","rides","rode","riding","ridden","rided"]
+} 
+
+ , 
+{ 
+"headWord": "right","rank": "93","words": ["right","rights","righted","righting","righter","rightest"]
+} 
+
+ , 
+{ 
+"headWord": "ring","rank": "424","words": ["ring","rings","ringed","rang","ringing","rung"]
+} 
+
+ , 
+{ 
+"headWord": "river","rank": "385","words": ["river","rivers"]
+} 
+
+ , 
+{ 
+"headWord": "road","rank": "578","words": ["road","roads","roaded","roading","roadings"]
+} 
+
+ , 
+{ 
+"headWord": "robot","rank": "817","words": ["robot","robots"]
+} 
+
+ , 
+{ 
+"headWord": "rock","rank": "352","words": ["rock","rocks","rocked","rocking","rockings"]
+} 
+
+ , 
+{ 
+"headWord": "roll","rank": "602","words": ["roll","rolls","rolled","rolling","rollings"]
+} 
+
+ , 
+{ 
+"headWord": "room","rank": "157","words": ["room","rooms","roomed","rooming","roomings"]
+} 
+
+ , 
+{ 
+"headWord": "rope","rank": "553","words": ["rope","ropes","roped","roping","ropings"]
+} 
+
+ , 
+{ 
+"headWord": "round","rank": "434","words": ["round","rounds","rounded","rounding","rounder","roundest","rounders"]
+} 
+
+ , 
+{ 
+"headWord": "row","rank": "793","words": ["row","rows","rowed","rowing","rowings"]
+} 
+
+ , 
+{ 
+"headWord": "run","rank": "134","words": ["run","runs","ran","running","runneth","runnin"]
+} 
+
+ , 
+{ 
+"headWord": "sad","rank": "338","words": ["sad","sadder","saddest"]
+} 
+
+ , 
+{ 
+"headWord": "safe","rank": "607","words": ["safe","safer","safest","safes"]
+} 
+
+ , 
+{ 
+"headWord": "same","rank": "228","words": "same"
+} 
+
+ , 
+{ 
+"headWord": "sand","rank": "860","words": ["sand","sands","sanded","sanding","sandings"]
+} 
+
+ , 
+{ 
+"headWord": "sandwich","rank": "870","words": ["sandwich","sandwiches","sandwiched","sandwiching","sandwichings"]
+} 
+
+ , 
+{ 
+"headWord": "Saturday","rank": "825","words": ["Saturday","Saturdays","saturday","saturdays"]
+} 
+
+ , 
+{ 
+"headWord": "save","rank": "467","words": ["save","saves","saved","saving","savings"]
+} 
+
+ , 
+{ 
+"headWord": "say","rank": "19","words": ["say","says","said","saying","sayed","sayin","sayings"]
+} 
+
+ , 
+{ 
+"headWord": "scare","rank": "679","words": ["scare","scares","scared","scaring","scarings","scareder","scaredest"]
+} 
+
+ , 
+{ 
+"headWord": "school","rank": "136","words": ["school","schools","schooled","schooling","schoolings"]
+} 
+
+ , 
+{ 
+"headWord": "scientist","rank": "713","words": ["scientist","scientists"]
+} 
+
+ , 
+{ 
+"headWord": "scissors","rank": "741","words": ["scissors","scissor","scissored","scissoring","scissorings"]
+} 
+
+ , 
+{ 
+"headWord": "scream","rank": "803","words": ["scream","screams","screamed","screaming","screamings"]
+} 
+
+ , 
+{ 
+"headWord": "sea","rank": "264","words": ["sea","seas"]
+} 
+
+ , 
+{ 
+"headWord": "second","rank": "362","words": ["second","seconds","seconded","seconding","sec"]
+} 
+
+ , 
+{ 
+"headWord": "secret","rank": "802","words": ["secret","secrets"]
+} 
+
+ , 
+{ 
+"headWord": "see","rank": "33","words": ["see","sees","saw","seeing","seen"]
+} 
+
+ , 
+{ 
+"headWord": "seem","rank": "437","words": ["seem","seems","seemed","seeming","seemings"]
+} 
+
+ , 
+{ 
+"headWord": "sell","rank": "606","words": ["sell","sells","sold","selling","selled"]
+} 
+
+ , 
+{ 
+"headWord": "send","rank": "482","words": ["send","sends","sended","sending","sent"]
+} 
+
+ , 
+{ 
+"headWord": "sentence","rank": "235","words": ["sentence","sentences","sentenced","sentencing","sentencings"]
+} 
+
+ , 
+{ 
+"headWord": "servant","rank": "858","words": ["servant","servants"]
+} 
+
+ , 
+{ 
+"headWord": "set","rank": "477","words": ["set","sets","setted","setting","settings"]
+} 
+
+ , 
+{ 
+"headWord": "seven","rank": "396","words": ["seven","sevens","seventh","sevenths"]
+} 
+
+ , 
+{ 
+"headWord": "several","rank": "701","words": ["several","severals"]
+} 
+
+ , 
+{ 
+"headWord": "shake","rank": "401","words": ["shake","shakes","shook","shaking","shaken","shaked"]
+} 
+
+ , 
+{ 
+"headWord": "shall","rank": "715","words": ["shall","shan"]
+} 
+
+ , 
+{ 
+"headWord": "shape","rank": "502","words": ["shape","shapes","shaped","shaping","shapings"]
+} 
+
+ , 
+{ 
+"headWord": "share","rank": "412","words": ["share","shares","shared","sharing","sharings"]
+} 
+
+ , 
+{ 
+"headWord": "shark","rank": "523","words": ["shark","sharks","sharked","sharking","sharkings"]
+} 
+
+ , 
+{ 
+"headWord": "she","rank": "18","words": ["she","her","hers"]
+} 
+
+ , 
+{ 
+"headWord": "sheep","rank": "726","words": ["sheep","sheeps"]
+} 
+
+ , 
+{ 
+"headWord": "ship","rank": "399","words": ["ship","ships","shipped","shipping","shippings"]
+} 
+
+ , 
+{ 
+"headWord": "shirt","rank": "569","words": ["shirt","shirts","shirted","shirting","shirtings"]
+} 
+
+ , 
+{ 
+"headWord": "shoe","rank": "505","words": ["shoe","shoes","shoed","shod","shoeing","shoeings"]
+} 
+
+ , 
+{ 
+"headWord": "shop","rank": "499","words": ["shop","shops","shopped","shopping","shoppings"]
+} 
+
+ , 
+{ 
+"headWord": "short","rank": "462","words": ["short","shorts","shorted","shorting","shorter","shortest"]
+} 
+
+ , 
+{ 
+"headWord": "should","rank": "186","words": ["should","shouldn","shoulda"]
+} 
+
+ , 
+{ 
+"headWord": "shoulder","rank": "799","words": ["shoulder","shoulders","shouldered","shouldering","shoulderings"]
+} 
+
+ , 
+{ 
+"headWord": "shout","rank": "324","words": ["shout","shouts","shouted","shouting","shoutings"]
+} 
+
+ , 
+{ 
+"headWord": "show","rank": "133","words": ["show","shows","showed","showing","shown","showings"]
+} 
+
+ , 
+{ 
+"headWord": "sick","rank": "664","words": ["sick","sicks","sicked","sicking","sicker","sickest"]
+} 
+
+ , 
+{ 
+"headWord": "side","rank": "318","words": ["side","sides","sided","siding","sidings"]
+} 
+
+ , 
+{ 
+"headWord": "sign","rank": "610","words": ["sign","signs","signed","signing","signings"]
+} 
+
+ , 
+{ 
+"headWord": "simple","rank": "594","words": ["simple","simpler","simplest"]
+} 
+
+ , 
+{ 
+"headWord": "since","rank": "642","words": "since"
+} 
+
+ , 
+{ 
+"headWord": "sing","rank": "105","words": ["sing","sings","sang","singing","sung","singin"]
+} 
+
+ , 
+{ 
+"headWord": "sir","rank": "728","words": ["sir","sirs"]
+} 
+
+ , 
+{ 
+"headWord": "sister","rank": "398","words": ["sister","sisters"]
+} 
+
+ , 
+{ 
+"headWord": "sit","rank": "196","words": ["sit","sits","sat","sitting","sittings"]
+} 
+
+ , 
+{ 
+"headWord": "six","rank": "291","words": ["six","sixes","sixth","sixthly","sixths"]
+} 
+
+ , 
+{ 
+"headWord": "size","rank": "814","words": ["size","sizes","sized","sizing","sizings"]
+} 
+
+ , 
+{ 
+"headWord": "skill","rank": "864","words": ["skill","skills","skilled"]
+} 
+
+ , 
+{ 
+"headWord": "skin","rank": "725","words": ["skin","skins","skinned","skinning","skinnings"]
+} 
+
+ , 
+{ 
+"headWord": "sky","rank": "445","words": ["sky","skies"]
+} 
+
+ , 
+{ 
+"headWord": "sleep","rank": "319","words": ["sleep","sleeps","slept","sleeping","sleepings"]
+} 
+
+ , 
+{ 
+"headWord": "slow","rank": "584","words": ["slow","slows","slowed","slowing","slower","slowest"]
+} 
+
+ , 
+{ 
+"headWord": "slowly","rank": "557","words": "slowly"
+} 
+
+ , 
+{ 
+"headWord": "small","rank": "141","words": ["small","smaller","smallest","smalls"]
+} 
+
+ , 
+{ 
+"headWord": "smell","rank": "644","words": ["smell","smells","smelled","smelling","smellings"]
+} 
+
+ , 
+{ 
+"headWord": "smile","rank": "240","words": ["smile","smiles","smiled","smiling","smilin"]
+} 
+
+ , 
+{ 
+"headWord": "snack","rank": "737","words": ["snack","snacks","snacked","snacking","snackings"]
+} 
+
+ , 
+{ 
+"headWord": "snake","rank": "670","words": ["snake","snakes","snaked","snaking","snakings"]
+} 
+
+ , 
+{ 
+"headWord": "snow","rank": "585","words": ["snow","snows","snowed","snowing","snowings"]
+} 
+
+ , 
+{ 
+"headWord": "so","rank": "43","words": "so"
+} 
+
+ , 
+{ 
+"headWord": "soccer","rank": "531","words": ["soccer","soccers"]
+} 
+
+ , 
+{ 
+"headWord": "sock","rank": "854","words": ["sock","socks","socked","socking","sockings"]
+} 
+
+ , 
+{ 
+"headWord": "soldier","rank": "759","words": ["soldier","soldiers","soldiered","soldiering","soldierings"]
+} 
+
+ , 
+{ 
+"headWord": "some","rank": "66","words": "some"
+} 
+
+ , 
+{ 
+"headWord": "someone","rank": "282","words": ["someone","someones"]
+} 
+
+ , 
+{ 
+"headWord": "something","rank": "112","words": ["something","somethin","somethings"]
+} 
+
+ , 
+{ 
+"headWord": "sometimes","rank": "359","words": "sometimes"
+} 
+
+ , 
+{ 
+"headWord": "son","rank": "593","words": ["son","sons","soned","sonning","sonnings"]
+} 
+
+ , 
+{ 
+"headWord": "song","rank": "156","words": ["song","songs"]
+} 
+
+ , 
+{ 
+"headWord": "soon","rank": "254","words": ["soon","sooner","soonest"]
+} 
+
+ , 
+{ 
+"headWord": "sorry","rank": "372","words": ["sorry","sorrier","sorriest"]
+} 
+
+ , 
+{ 
+"headWord": "sound","rank": "184","words": ["sound","sounds","sounded","sounding","soundings"]
+} 
+
+ , 
+{ 
+"headWord": "space","rank": "443","words": ["space","spaces","spaced","spacing","spacings"]
+} 
+
+ , 
+{ 
+"headWord": "speak","rank": "212","words": ["speak","speaks","spoke","speaking","spoken"]
+} 
+
+ , 
+{ 
+"headWord": "special","rank": "348","words": ["special","specials","specialled","specialling","speciallings"]
+} 
+
+ , 
+{ 
+"headWord": "spend","rank": "618","words": ["spend","spends","spended","spending","spent","spendings"]
+} 
+
+ , 
+{ 
+"headWord": "sport","rank": "514","words": ["sport","sports","sported","sporting","sportings"]
+} 
+
+ , 
+{ 
+"headWord": "square","rank": "809","words": ["square","squares","squared","squaring","squarer","squarest"]
+} 
+
+ , 
+{ 
+"headWord": "squeak","rank": "850","words": ["squeak","squeaks","squeaked","squeaking","squeakings"]
+} 
+
+ , 
+{ 
+"headWord": "stand","rank": "260","words": ["stand","stands","stood","standing","standed","standings"]
+} 
+
+ , 
+{ 
+"headWord": "star","rank": "532","words": ["star","stars","starred","starring","starrings"]
+} 
+
+ , 
+{ 
+"headWord": "start","rank": "153","words": ["start","starts","started","starting","startings"]
+} 
+
+ , 
+{ 
+"headWord": "station","rank": "757","words": ["station","stations","stationed","stationing","stationings"]
+} 
+
+ , 
+{ 
+"headWord": "stay","rank": "273","words": ["stay","stays","stayed","staying","stayings"]
+} 
+
+ , 
+{ 
+"headWord": "step","rank": "408","words": ["step","steps","stepped","stepping","steppings"]
+} 
+
+ , 
+{ 
+"headWord": "stick","rank": "453","words": ["stick","sticks","stuck","sticking","sticked"]
+} 
+
+ , 
+{ 
+"headWord": "still","rank": "215","words": ["still","stills","stilled","stilling","stiller","stillest"]
+} 
+
+ , 
+{ 
+"headWord": "stomp","rank": "441","words": ["stomp","stomps","stomped","stomping","stompings"]
+} 
+
+ , 
+{ 
+"headWord": "stone","rank": "780","words": ["stone","stones","stoned","stoning","stonings"]
+} 
+
+ , 
+{ 
+"headWord": "stop","rank": "174","words": ["stop","stops","stopped","stopping","stoppings"]
+} 
+
+ , 
+{ 
+"headWord": "store","rank": "611","words": ["store","stores","stored","storing","storings"]
+} 
+
+ , 
+{ 
+"headWord": "story","rank": "170","words": ["story","stories","storied","storey","storys","storeys"]
+} 
+
+ , 
+{ 
+"headWord": "straight","rank": "801","words": ["straight","straighter","straightest","straights"]
+} 
+
+ , 
+{ 
+"headWord": "strange","rank": "599","words": ["strange","strangest"]
+} 
+
+ , 
+{ 
+"headWord": "street","rank": "364","words": ["street","streets"]
+} 
+
+ , 
+{ 
+"headWord": "strong","rank": "358","words": ["strong","stronger","strongest"]
+} 
+
+ , 
+{ 
+"headWord": "student","rank": "51","words": ["student","students"]
+} 
+
+ , 
+{ 
+"headWord": "study","rank": "373","words": ["study","studies","studied","studying","studyings"]
+} 
+
+ , 
+{ 
+"headWord": "such","rank": "347","words": "such"
+} 
+
+ , 
+{ 
+"headWord": "suddenly","rank": "591","words": "suddenly"
+} 
+
+ , 
+{ 
+"headWord": "summer","rank": "683","words": ["summer","summers","summered","summering","summerings"]
+} 
+
+ , 
+{ 
+"headWord": "sun","rank": "414","words": ["sun","suns","sunned","sunning","sunnings"]
+} 
+
+ , 
+{ 
+"headWord": "sure","rank": "185","words": ["sure","surer","surest"]
+} 
+
+ , 
+{ 
+"headWord": "surprise","rank": "409","words": ["surprise","surprises","surprised","surprising","surprisings"]
+} 
+
+ , 
+{ 
+"headWord": "sweet","rank": "832","words": ["sweet","sweets","sweeter","sweetest"]
+} 
+
+ , 
+{ 
+"headWord": "swim","rank": "288","words": ["swim","swims","swam","swimming","swum","swimmed"]
+} 
+
+ , 
+{ 
+"headWord": "swing","rank": "833","words": ["swing","swings","swung","swinging","swingings"]
+} 
+
+ , 
+{ 
+"headWord": "swish","rank": "873","words": ["swish","swishes","swished","swishing","swishings"]
+} 
+
+ , 
+{ 
+"headWord": "table","rank": "320","words": ["table","tables","tabled","tabling","tablings"]
+} 
+
+ , 
+{ 
+"headWord": "tail","rank": "636","words": ["tail","tails","tailed","tailing","tailings"]
+} 
+
+ , 
+{ 
+"headWord": "take","rank": "58","words": ["take","takes","took","taking","taken","takings"]
+} 
+
+ , 
+{ 
+"headWord": "talk","rank": "142","words": ["talk","talks","talked","talking","talkin"]
+} 
+
+ , 
+{ 
+"headWord": "tall","rank": "497","words": ["tall","taller","tallest"]
+} 
+
+ , 
+{ 
+"headWord": "teach","rank": "435","words": ["teach","teaches","taught","teaching","teachings"]
+} 
+
+ , 
+{ 
+"headWord": "teacher","rank": "369","words": ["teacher","teachers"]
+} 
+
+ , 
+{ 
+"headWord": "team","rank": "287","words": ["team","teams","teamed","teaming","teamings"]
+} 
+
+ , 
+{ 
+"headWord": "teddy","rank": "816","words": ["teddy","teddies"]
+} 
+
+ , 
+{ 
+"headWord": "tell","rank": "82","words": ["tell","tells","told","telling","tellin","telled"]
+} 
+
+ , 
+{ 
+"headWord": "ten","rank": "535","words": ["ten","tens","tenth","tenths"]
+} 
+
+ , 
+{ 
+"headWord": "terrible","rank": "837","words": ["terrible","terribles"]
+} 
+
+ , 
+{ 
+"headWord": "test","rank": "764","words": ["test","tests","tested","testing","testings"]
+} 
+
+ , 
+{ 
+"headWord": "text","rank": "627","words": ["text","texts","texted","texting","textings"]
+} 
+
+ , 
+{ 
+"headWord": "than","rank": "158","words": "than"
+} 
+
+ , 
+{ 
+"headWord": "thank","rank": "271","words": ["thank","thanks","thanked","thanking","thankings"]
+} 
+
+ , 
+{ 
+"headWord": "that","rank": "16","words": ["that","those"]
+} 
+
+ , 
+{ 
+"headWord": "the","rank": "1","words": "the"
+} 
+
+ , 
+{ 
+"headWord": "then","rank": "39","words": "then"
+} 
+
+ , 
+{ 
+"headWord": "there","rank": "28","words": "there"
+} 
+
+ , 
+{ 
+"headWord": "they","rank": "13","words": ["they","theys"]
+} 
+
+ , 
+{ 
+"headWord": "thing","rank": "83","words": ["thing","things"]
+} 
+
+ , 
+{ 
+"headWord": "think","rank": "47","words": ["think","thinks","thought","thinking","thinked","thoughts"]
+} 
+
+ , 
+{ 
+"headWord": "this","rank": "22","words": ["this","these"]
+} 
+
+ , 
+{ 
+"headWord": "though","rank": "687","words": "though"
+} 
+
+ , 
+{ 
+"headWord": "thousand","rank": "698","words": ["thousand","thousands"]
+} 
+
+ , 
+{ 
+"headWord": "three","rank": "95","words": ["three","threes","third","thirds"]
+} 
+
+ , 
+{ 
+"headWord": "through","rank": "189","words": "through"
+} 
+
+ , 
+{ 
+"headWord": "throw","rank": "540","words": ["throw","throws","threw","throwing","thrown","throwed"]
+} 
+
+ , 
+{ 
+"headWord": "time","rank": "46","words": ["time","times","timed","timing","timings"]
+} 
+
+ , 
+{ 
+"headWord": "tire","rank": "500","words": ["tire","tires","tired","tiring","tyre","tyres","tireder","tiredest"]
+} 
+
+ , 
+{ 
+"headWord": "to","rank": "6","words": "to"
+} 
+
+ , 
+{ 
+"headWord": "today","rank": "236","words": ["today","todays"]
+} 
+
+ , 
+{ 
+"headWord": "toe","rank": "506","words": ["toe","toes","toed","toeing","toeings"]
+} 
+
+ , 
+{ 
+"headWord": "together","rank": "176","words": ["together","togethers"]
+} 
+
+ , 
+{ 
+"headWord": "tomorrow","rank": "601","words": ["tomorrow","tomorrows"]
+} 
+
+ , 
+{ 
+"headWord": "too","rank": "77","words": "too"
+} 
+
+ , 
+{ 
+"headWord": "tooth","rank": "613","words": ["tooth","teeth","toothed","tooths"]
+} 
+
+ , 
+{ 
+"headWord": "top","rank": "368","words": ["top","tops","topped","topping","toppings"]
+} 
+
+ , 
+{ 
+"headWord": "touch","rank": "646","words": ["touch","touches","touched","touching","touchings"]
+} 
+
+ , 
+{ 
+"headWord": "toward","rank": "444","words": ["toward","towards"]
+} 
+
+ , 
+{ 
+"headWord": "town","rank": "302","words": ["town","towns"]
+} 
+
+ , 
+{ 
+"headWord": "toy","rank": "391","words": ["toy","toys","toyed","toying","toyings"]
+} 
+
+ , 
+{ 
+"headWord": "train","rank": "317","words": ["train","trains","trained","training","trainings"]
+} 
+
+ , 
+{ 
+"headWord": "travel","rank": "428","words": ["travel","travels","traveled","traveling","travelled","travelling","travellin"]
+} 
+
+ , 
+{ 
+"headWord": "treat","rank": "575","words": ["treat","treats","treated","treating","treatings"]
+} 
+
+ , 
+{ 
+"headWord": "tree","rank": "164","words": ["tree","trees"]
+} 
+
+ , 
+{ 
+"headWord": "trick","rank": "625","words": ["trick","tricks","tricked","tricking","trickings"]
+} 
+
+ , 
+{ 
+"headWord": "trip","rank": "635","words": ["trip","trips","tripped","tripping","trippings"]
+} 
+
+ , 
+{ 
+"headWord": "trouble","rank": "831","words": ["trouble","troubles","troubled","troubling","troublings"]
+} 
+
+ , 
+{ 
+"headWord": "truck","rank": "667","words": ["truck","trucks","trucked","trucking","truckings"]
+} 
+
+ , 
+{ 
+"headWord": "true","rank": "222","words": ["true","trues","trued","truing","truer","truest"]
+} 
+
+ , 
+{ 
+"headWord": "try","rank": "124","words": ["try","tries","tried","trying","tryed"]
+} 
+
+ , 
+{ 
+"headWord": "turn","rank": "154","words": ["turn","turns","turned","turning","turnings"]
+} 
+
+ , 
+{ 
+"headWord": "twenty","rank": "849","words": ["twenty","twenties","twentieth","twentieths"]
+} 
+
+ , 
+{ 
+"headWord": "two","rank": "63","words": ["two","twos"]
+} 
+
+ , 
+{ 
+"headWord": "type","rank": "742","words": ["type","types","typed","typing","typings"]
+} 
+
+ , 
+{ 
+"headWord": "uncle","rank": "650","words": ["uncle","uncles","Uncle","Uncles"]
+} 
+
+ , 
+{ 
+"headWord": "under","rank": "303","words": "under"
+} 
+
+ , 
+{ 
+"headWord": "understand","rank": "297","words": ["understand","understands","understood","understanding","understandings"]
+} 
+
+ , 
+{ 
+"headWord": "unit","rank": "859","words": ["unit","units"]
+} 
+
+ , 
+{ 
+"headWord": "until","rank": "388","words": ["until","til"]
+} 
+
+ , 
+{ 
+"headWord": "up","rank": "41","words": ["up","ups","upped","upping","uppings"]
+} 
+
+ , 
+{ 
+"headWord": "upbeat","rank": "301","words": ["upbeat","upbeats"]
+} 
+
+ , 
+{ 
+"headWord": "use","rank": "70","words": ["use","uses","used","using","usings"]
+} 
+
+ , 
+{ 
+"headWord": "usually","rank": "451","words": "usually"
+} 
+
+ , 
+{ 
+"headWord": "vegetable","rank": "719","words": ["vegetable","vegetables"]
+} 
+
+ , 
+{ 
+"headWord": "very","rank": "52","words": "very"
+} 
+
+ , 
+{ 
+"headWord": "video","rank": "329","words": ["video","videos","videoed","videoing","videoings"]
+} 
+
+ , 
+{ 
+"headWord": "village","rank": "643","words": ["village","villages"]
+} 
+
+ , 
+{ 
+"headWord": "visit","rank": "310","words": ["visit","visits","visited","visiting","visitings"]
+} 
+
+ , 
+{ 
+"headWord": "voice","rank": "496","words": ["voice","voices","voiced","voicing","voicings"]
+} 
+
+ , 
+{ 
+"headWord": "vroom","rank": "760","words": ["vroom","vrooms","vroomed","vrooming","vroomings"]
+} 
+
+ , 
+{ 
+"headWord": "wait","rank": "190","words": ["wait","waits","waited","waiting","waitings"]
+} 
+
+ , 
+{ 
+"headWord": "wake","rank": "654","words": ["wake","wakes","woke","waking","woken","wakeing","waked"]
+} 
+
+ , 
+{ 
+"headWord": "walk","rank": "131","words": ["walk","walks","walked","walking","walkings"]
+} 
+
+ , 
+{ 
+"headWord": "wall","rank": "476","words": ["wall","walls","walled","walling","wallings"]
+} 
+
+ , 
+{ 
+"headWord": "want","rank": "48","words": ["want","wants","wanted","wanting","wantin","wanna"]
+} 
+
+ , 
+{ 
+"headWord": "warm","rank": "365","words": ["warm","warms","warmed","warming","warmer","warmest","warmers"]
+} 
+
+ , 
+{ 
+"headWord": "wash","rank": "568","words": ["wash","washes","washed","washing","washings"]
+} 
+
+ , 
+{ 
+"headWord": "watch","rank": "183","words": ["watch","watches","watched","watching","watchings"]
+} 
+
+ , 
+{ 
+"headWord": "water","rank": "139","words": ["water","waters","watered","watering","waterings"]
+} 
+
+ , 
+{ 
+"headWord": "wave","rank": "577","words": ["wave","waves","waved","waving","wavings"]
+} 
+
+ , 
+{ 
+"headWord": "way","rank": "106","words": ["way","ways"]
+} 
+
+ , 
+{ 
+"headWord": "we","rank": "17","words": ["we","us","our","ours"]
+} 
+
+ , 
+{ 
+"headWord": "wear","rank": "242","words": ["wear","wears","wore","wearing","worn"]
+} 
+
+ , 
+{ 
+"headWord": "weather","rank": "529","words": ["weather","weathers","weathered","weathering","weatherings"]
+} 
+
+ , 
+{ 
+"headWord": "week","rank": "378","words": ["week","weeks"]
+} 
+
+ , 
+{ 
+"headWord": "weekend","rank": "852","words": ["weekend","weekends","weekended","weekending","weekendings"]
+} 
+
+ , 
+{ 
+"headWord": "welcome","rank": "662","words": ["welcome","welcomes","welcomed","welcoming","welcomings"]
+} 
+
+ , 
+{ 
+"headWord": "well","rank": "169","words": ["well","wells","welled","welling","wellings"]
+} 
+
+ , 
+{ 
+"headWord": "whale","rank": "869","words": ["whale","whales","whaling","whalings"]
+} 
+
+ , 
+{ 
+"headWord": "what","rank": "23","words": ["what","whats"]
+} 
+
+ , 
+{ 
+"headWord": "wheel","rank": "697","words": ["wheel","wheels","wheeled","wheeling","wheelings"]
+} 
+
+ , 
+{ 
+"headWord": "when","rank": "50","words": "when"
+} 
+
+ , 
+{ 
+"headWord": "where","rank": "78","words": "where"
+} 
+
+ , 
+{ 
+"headWord": "which","rank": "166","words": "which"
+} 
+
+ , 
+{ 
+"headWord": "while","rank": "283","words": ["while","whiles","whiled","whiling"]
+} 
+
+ , 
+{ 
+"headWord": "white","rank": "336","words": ["white","whiter","whitest","whites"]
+} 
+
+ , 
+{ 
+"headWord": "who","rank": "68","words": "who"
+} 
+
+ , 
+{ 
+"headWord": "whoa","rank": "415","words": "whoa"
+} 
+
+ , 
+{ 
+"headWord": "whole","rank": "552","words": ["whole","wholes"]
+} 
+
+ , 
+{ 
+"headWord": "why","rank": "111","words": "why"
+} 
+
+ , 
+{ 
+"headWord": "wife","rank": "655","words": ["wife","wives","wifes"]
+} 
+
+ , 
+{ 
+"headWord": "wild","rank": "839","words": ["wild","wilder","wildest","wilds"]
+} 
+
+ , 
+{ 
+"headWord": "will","rank": "30","words": ["will","wills","willed","willing","won","ll"]
+} 
+
+ , 
+{ 
+"headWord": "win","rank": "630","words": ["win","wins","winning","winned","winnings"]
+} 
+
+ , 
+{ 
+"headWord": "wind","rank": "542","words": ["wind","winds","winded","winding","windings"]
+} 
+
+ , 
+{ 
+"headWord": "window","rank": "466","words": ["window","windows","windowed","windowing","windowings"]
+} 
+
+ , 
+{ 
+"headWord": "wing","rank": "779","words": ["wing","wings","winged","winging","wingings"]
+} 
+
+ , 
+{ 
+"headWord": "winter","rank": "820","words": ["winter","winters","wintered","wintering","winterings"]
+} 
+
+ , 
+{ 
+"headWord": "wish","rank": "524","words": ["wish","wishes","wished","wishing","wishings"]
+} 
+
+ , 
+{ 
+"headWord": "witch","rank": "751","words": ["witch","witches","witched","witching","witchings"]
+} 
+
+ , 
+{ 
+"headWord": "with","rank": "25","words": "with"
+} 
+
+ , 
+{ 
+"headWord": "without","rank": "371","words": "without"
+} 
+
+ , 
+{ 
+"headWord": "woman","rank": "255","words": ["woman","women","womans","womens"]
+} 
+
+ , 
+{ 
+"headWord": "wonder","rank": "563","words": ["wonder","wonders","wondered","wondering","wonderings"]
+} 
+
+ , 
+{ 
+"headWord": "wonderful","rank": "609","words": "wonderful"
+} 
+
+ , 
+{ 
+"headWord": "wood","rank": "826","words": ["wood","woods","wooded"]
+} 
+
+ , 
+{ 
+"headWord": "word","rank": "67","words": ["word","words","worded","wording","wordings"]
+} 
+
+ , 
+{ 
+"headWord": "work","rank": "97","words": ["work","works","worked","working","workings"]
+} 
+
+ , 
+{ 
+"headWord": "world","rank": "152","words": ["world","worlds"]
+} 
+
+ , 
+{ 
+"headWord": "worry","rank": "345","words": ["worry","worries","worried","worrying","worryings"]
+} 
+
+ , 
+{ 
+"headWord": "would","rank": "94","words": ["would","wouldn"]
+} 
+
+ , 
+{ 
+"headWord": "write","rank": "126","words": ["write","writes","wrote","writing","written","writings"]
+} 
+
+ , 
+{ 
+"headWord": "wrong","rank": "459","words": ["wrong","wrongs","wronged","wronging","wronger","wrongest"]
+} 
+
+ , 
+{ 
+"headWord": "yeah","rank": "203","words": ["yeah","yeh"]
+} 
+
+ , 
+{ 
+"headWord": "year","rank": "125","words": ["year","years"]
+} 
+
+ , 
+{ 
+"headWord": "yellow","rank": "422","words": ["yellow","yellows","yellowed","yellowing","yellower","yellowest"]
+} 
+
+ , 
+{ 
+"headWord": "yep","rank": "766","words": ["yep","yup"]
+} 
+
+ , 
+{ 
+"headWord": "yes","rank": "222","words": ["yes","yeses"]
+} 
+
+ , 
+{ 
+"headWord": "yesterday","rank": "847","words": ["yesterday","yesterdays"]
+} 
+
+ , 
+{ 
+"headWord": "yet","rank": "558","words": "yet"
+} 
+
+ , 
+{ 
+"headWord": "you","rank": "7","words": ["you","your","yours","y","ye"]
+} 
+
+ , 
+{ 
+"headWord": "young","rank": "237","words": ["young","younger","youngest"]
+} 
+
+ , 
+{ 
+"headWord": "yourself","rank": "556","words": ["yourself","yourselves","yerself","yerselves"]
+} 
+
+ , 
+{ 
+"headWord": "yum","rank": "736","words": "yum"
+} 
+
+ , 
+{ 
+"headWord": "zoo","rank": "748","words": ["zoo","zoos"]
+} 
+],
+    "listAuthor": "Browne, C. and Culligan, B.",
+    "listAuthorSite": "https://www.charlie-browne.com/",                                      
+    "listLicense": "Creative Commons Attribution-ShareAlike 4.0 International License",
+    "listLicenseTag": "New Dolch List by Browne, C. and Culligan, B., is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.",
+    "listSource" : "https://www.newgeneralservicelist.com/new-dolch-list",
+    "adaptedBy": "Kevin J Bowman",
+    "adpationSource": "https://www.kevinjbowman.com/sightwords/NewDolchList1_1.json"
+}

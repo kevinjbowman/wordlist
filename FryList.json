@@ -1,0 +1,4081 @@
+{
+ "fryWordList" :  [ 
+{ 
+"frequencyRank": "1","word": "the"} 
+
+ , 
+{ 
+"frequencyRank": "2","word": "of"} 
+
+ , 
+{ 
+"frequencyRank": "3","word": "and"} 
+
+ , 
+{ 
+"frequencyRank": "4","word": "a"} 
+
+ , 
+{ 
+"frequencyRank": "5","word": "to"} 
+
+ , 
+{ 
+"frequencyRank": "6","word": "in"} 
+
+ , 
+{ 
+"frequencyRank": "7","word": "is"} 
+
+ , 
+{ 
+"frequencyRank": "8","word": "you"} 
+
+ , 
+{ 
+"frequencyRank": "9","word": "that"} 
+
+ , 
+{ 
+"frequencyRank": "10","word": "it"} 
+
+ , 
+{ 
+"frequencyRank": "11","word": "he"} 
+
+ , 
+{ 
+"frequencyRank": "12","word": "was"} 
+
+ , 
+{ 
+"frequencyRank": "13","word": "for"} 
+
+ , 
+{ 
+"frequencyRank": "14","word": "on"} 
+
+ , 
+{ 
+"frequencyRank": "15","word": "are"} 
+
+ , 
+{ 
+"frequencyRank": "16","word": "as"} 
+
+ , 
+{ 
+"frequencyRank": "17","word": "with"} 
+
+ , 
+{ 
+"frequencyRank": "18","word": "his"} 
+
+ , 
+{ 
+"frequencyRank": "19","word": "they"} 
+
+ , 
+{ 
+"frequencyRank": "20","word": "I"} 
+
+ , 
+{ 
+"frequencyRank": "21","word": "at"} 
+
+ , 
+{ 
+"frequencyRank": "22","word": "be"} 
+
+ , 
+{ 
+"frequencyRank": "23","word": "this"} 
+
+ , 
+{ 
+"frequencyRank": "24","word": "have"} 
+
+ , 
+{ 
+"frequencyRank": "25","word": "from"} 
+
+ , 
+{ 
+"frequencyRank": "26","word": "or"} 
+
+ , 
+{ 
+"frequencyRank": "27","word": "one"} 
+
+ , 
+{ 
+"frequencyRank": "28","word": "had"} 
+
+ , 
+{ 
+"frequencyRank": "29","word": "by"} 
+
+ , 
+{ 
+"frequencyRank": "30","word": "words"} 
+
+ , 
+{ 
+"frequencyRank": "31","word": "but"} 
+
+ , 
+{ 
+"frequencyRank": "32","word": "not"} 
+
+ , 
+{ 
+"frequencyRank": "33","word": "what"} 
+
+ , 
+{ 
+"frequencyRank": "34","word": "all"} 
+
+ , 
+{ 
+"frequencyRank": "35","word": "were"} 
+
+ , 
+{ 
+"frequencyRank": "36","word": "we"} 
+
+ , 
+{ 
+"frequencyRank": "37","word": "when"} 
+
+ , 
+{ 
+"frequencyRank": "38","word": "your"} 
+
+ , 
+{ 
+"frequencyRank": "39","word": "can"} 
+
+ , 
+{ 
+"frequencyRank": "40","word": "said"} 
+
+ , 
+{ 
+"frequencyRank": "41","word": "there"} 
+
+ , 
+{ 
+"frequencyRank": "42","word": "use"} 
+
+ , 
+{ 
+"frequencyRank": "43","word": "an"} 
+
+ , 
+{ 
+"frequencyRank": "44","word": "each"} 
+
+ , 
+{ 
+"frequencyRank": "45","word": "which"} 
+
+ , 
+{ 
+"frequencyRank": "46","word": "she"} 
+
+ , 
+{ 
+"frequencyRank": "47","word": "do"} 
+
+ , 
+{ 
+"frequencyRank": "48","word": "how"} 
+
+ , 
+{ 
+"frequencyRank": "49","word": "their"} 
+
+ , 
+{ 
+"frequencyRank": "50","word": "if"} 
+
+ , 
+{ 
+"frequencyRank": "51","word": "will"} 
+
+ , 
+{ 
+"frequencyRank": "52","word": "up"} 
+
+ , 
+{ 
+"frequencyRank": "53","word": "other"} 
+
+ , 
+{ 
+"frequencyRank": "54","word": "about"} 
+
+ , 
+{ 
+"frequencyRank": "55","word": "out"} 
+
+ , 
+{ 
+"frequencyRank": "56","word": "many"} 
+
+ , 
+{ 
+"frequencyRank": "57","word": "then"} 
+
+ , 
+{ 
+"frequencyRank": "58","word": "them"} 
+
+ , 
+{ 
+"frequencyRank": "59","word": "these"} 
+
+ , 
+{ 
+"frequencyRank": "60","word": "so"} 
+
+ , 
+{ 
+"frequencyRank": "61","word": "some"} 
+
+ , 
+{ 
+"frequencyRank": "62","word": "her"} 
+
+ , 
+{ 
+"frequencyRank": "63","word": "would"} 
+
+ , 
+{ 
+"frequencyRank": "64","word": "make"} 
+
+ , 
+{ 
+"frequencyRank": "65","word": "like"} 
+
+ , 
+{ 
+"frequencyRank": "66","word": "him"} 
+
+ , 
+{ 
+"frequencyRank": "67","word": "into"} 
+
+ , 
+{ 
+"frequencyRank": "68","word": "time"} 
+
+ , 
+{ 
+"frequencyRank": "69","word": "has"} 
+
+ , 
+{ 
+"frequencyRank": "70","word": "look"} 
+
+ , 
+{ 
+"frequencyRank": "71","word": "two"} 
+
+ , 
+{ 
+"frequencyRank": "72","word": "more"} 
+
+ , 
+{ 
+"frequencyRank": "73","word": "write"} 
+
+ , 
+{ 
+"frequencyRank": "74","word": "go"} 
+
+ , 
+{ 
+"frequencyRank": "75","word": "see"} 
+
+ , 
+{ 
+"frequencyRank": "76","word": "number"} 
+
+ , 
+{ 
+"frequencyRank": "77","word": "no"} 
+
+ , 
+{ 
+"frequencyRank": "78","word": "way"} 
+
+ , 
+{ 
+"frequencyRank": "79","word": "could"} 
+
+ , 
+{ 
+"frequencyRank": "80","word": "people"} 
+
+ , 
+{ 
+"frequencyRank": "81","word": "my"} 
+
+ , 
+{ 
+"frequencyRank": "82","word": "than"} 
+
+ , 
+{ 
+"frequencyRank": "83","word": "first"} 
+
+ , 
+{ 
+"frequencyRank": "84","word": "water"} 
+
+ , 
+{ 
+"frequencyRank": "85","word": "been"} 
+
+ , 
+{ 
+"frequencyRank": "86","word": "called"} 
+
+ , 
+{ 
+"frequencyRank": "87","word": "who"} 
+
+ , 
+{ 
+"frequencyRank": "88","word": "oil"} 
+
+ , 
+{ 
+"frequencyRank": "89","word": "sit"} 
+
+ , 
+{ 
+"frequencyRank": "90","word": "now"} 
+
+ , 
+{ 
+"frequencyRank": "91","word": "find"} 
+
+ , 
+{ 
+"frequencyRank": "92","word": "long"} 
+
+ , 
+{ 
+"frequencyRank": "93","word": "down"} 
+
+ , 
+{ 
+"frequencyRank": "94","word": "day"} 
+
+ , 
+{ 
+"frequencyRank": "95","word": "did"} 
+
+ , 
+{ 
+"frequencyRank": "96","word": "get"} 
+
+ , 
+{ 
+"frequencyRank": "97","word": "come"} 
+
+ , 
+{ 
+"frequencyRank": "98","word": "made"} 
+
+ , 
+{ 
+"frequencyRank": "99","word": "may"} 
+
+ , 
+{ 
+"frequencyRank": "100","word": "part"} 
+
+ , 
+{ 
+"frequencyRank": "101","word": "over"} 
+
+ , 
+{ 
+"frequencyRank": "102","word": "new"} 
+
+ , 
+{ 
+"frequencyRank": "103","word": "sound"} 
+
+ , 
+{ 
+"frequencyRank": "104","word": "take"} 
+
+ , 
+{ 
+"frequencyRank": "105","word": "only"} 
+
+ , 
+{ 
+"frequencyRank": "106","word": "little"} 
+
+ , 
+{ 
+"frequencyRank": "107","word": "work"} 
+
+ , 
+{ 
+"frequencyRank": "108","word": "know"} 
+
+ , 
+{ 
+"frequencyRank": "109","word": "place"} 
+
+ , 
+{ 
+"frequencyRank": "110","word": "years"} 
+
+ , 
+{ 
+"frequencyRank": "111","word": "live"} 
+
+ , 
+{ 
+"frequencyRank": "112","word": "me"} 
+
+ , 
+{ 
+"frequencyRank": "113","word": "back"} 
+
+ , 
+{ 
+"frequencyRank": "114","word": "give"} 
+
+ , 
+{ 
+"frequencyRank": "115","word": "most"} 
+
+ , 
+{ 
+"frequencyRank": "116","word": "very"} 
+
+ , 
+{ 
+"frequencyRank": "117","word": "after"} 
+
+ , 
+{ 
+"frequencyRank": "118","word": "things"} 
+
+ , 
+{ 
+"frequencyRank": "119","word": "our"} 
+
+ , 
+{ 
+"frequencyRank": "120","word": "just"} 
+
+ , 
+{ 
+"frequencyRank": "121","word": "name"} 
+
+ , 
+{ 
+"frequencyRank": "122","word": "good"} 
+
+ , 
+{ 
+"frequencyRank": "123","word": "sentence"} 
+
+ , 
+{ 
+"frequencyRank": "124","word": "man"} 
+
+ , 
+{ 
+"frequencyRank": "125","word": "think"} 
+
+ , 
+{ 
+"frequencyRank": "126","word": "say"} 
+
+ , 
+{ 
+"frequencyRank": "127","word": "great"} 
+
+ , 
+{ 
+"frequencyRank": "128","word": "where"} 
+
+ , 
+{ 
+"frequencyRank": "129","word": "help"} 
+
+ , 
+{ 
+"frequencyRank": "130","word": "through"} 
+
+ , 
+{ 
+"frequencyRank": "131","word": "much"} 
+
+ , 
+{ 
+"frequencyRank": "132","word": "before"} 
+
+ , 
+{ 
+"frequencyRank": "133","word": "line"} 
+
+ , 
+{ 
+"frequencyRank": "134","word": "right"} 
+
+ , 
+{ 
+"frequencyRank": "135","word": "too"} 
+
+ , 
+{ 
+"frequencyRank": "136","word": "means"} 
+
+ , 
+{ 
+"frequencyRank": "137","word": "old"} 
+
+ , 
+{ 
+"frequencyRank": "138","word": "any"} 
+
+ , 
+{ 
+"frequencyRank": "139","word": "same"} 
+
+ , 
+{ 
+"frequencyRank": "140","word": "tell"} 
+
+ , 
+{ 
+"frequencyRank": "141","word": "boy"} 
+
+ , 
+{ 
+"frequencyRank": "142","word": "follow"} 
+
+ , 
+{ 
+"frequencyRank": "143","word": "came"} 
+
+ , 
+{ 
+"frequencyRank": "144","word": "want"} 
+
+ , 
+{ 
+"frequencyRank": "145","word": "show"} 
+
+ , 
+{ 
+"frequencyRank": "146","word": "also"} 
+
+ , 
+{ 
+"frequencyRank": "147","word": "around"} 
+
+ , 
+{ 
+"frequencyRank": "148","word": "form"} 
+
+ , 
+{ 
+"frequencyRank": "149","word": "three"} 
+
+ , 
+{ 
+"frequencyRank": "150","word": "small"} 
+
+ , 
+{ 
+"frequencyRank": "151","word": "set"} 
+
+ , 
+{ 
+"frequencyRank": "152","word": "put"} 
+
+ , 
+{ 
+"frequencyRank": "153","word": "end"} 
+
+ , 
+{ 
+"frequencyRank": "154","word": "does"} 
+
+ , 
+{ 
+"frequencyRank": "155","word": "another"} 
+
+ , 
+{ 
+"frequencyRank": "156","word": "well"} 
+
+ , 
+{ 
+"frequencyRank": "157","word": "large"} 
+
+ , 
+{ 
+"frequencyRank": "158","word": "must"} 
+
+ , 
+{ 
+"frequencyRank": "159","word": "big"} 
+
+ , 
+{ 
+"frequencyRank": "160","word": "even"} 
+
+ , 
+{ 
+"frequencyRank": "161","word": "such"} 
+
+ , 
+{ 
+"frequencyRank": "162","word": "because"} 
+
+ , 
+{ 
+"frequencyRank": "163","word": "turn"} 
+
+ , 
+{ 
+"frequencyRank": "164","word": "here"} 
+
+ , 
+{ 
+"frequencyRank": "165","word": "why"} 
+
+ , 
+{ 
+"frequencyRank": "166","word": "ask"} 
+
+ , 
+{ 
+"frequencyRank": "167","word": "went"} 
+
+ , 
+{ 
+"frequencyRank": "168","word": "men"} 
+
+ , 
+{ 
+"frequencyRank": "169","word": "read"} 
+
+ , 
+{ 
+"frequencyRank": "170","word": "need"} 
+
+ , 
+{ 
+"frequencyRank": "171","word": "land"} 
+
+ , 
+{ 
+"frequencyRank": "172","word": "different"} 
+
+ , 
+{ 
+"frequencyRank": "173","word": "home"} 
+
+ , 
+{ 
+"frequencyRank": "174","word": "us"} 
+
+ , 
+{ 
+"frequencyRank": "175","word": "move"} 
+
+ , 
+{ 
+"frequencyRank": "176","word": "try"} 
+
+ , 
+{ 
+"frequencyRank": "177","word": "kind"} 
+
+ , 
+{ 
+"frequencyRank": "178","word": "hand"} 
+
+ , 
+{ 
+"frequencyRank": "179","word": "picture"} 
+
+ , 
+{ 
+"frequencyRank": "180","word": "again"} 
+
+ , 
+{ 
+"frequencyRank": "181","word": "change"} 
+
+ , 
+{ 
+"frequencyRank": "182","word": "off"} 
+
+ , 
+{ 
+"frequencyRank": "183","word": "play"} 
+
+ , 
+{ 
+"frequencyRank": "184","word": "spell"} 
+
+ , 
+{ 
+"frequencyRank": "185","word": "air"} 
+
+ , 
+{ 
+"frequencyRank": "186","word": "away"} 
+
+ , 
+{ 
+"frequencyRank": "187","word": "animal"} 
+
+ , 
+{ 
+"frequencyRank": "188","word": "house"} 
+
+ , 
+{ 
+"frequencyRank": "189","word": "point"} 
+
+ , 
+{ 
+"frequencyRank": "190","word": "page"} 
+
+ , 
+{ 
+"frequencyRank": "191","word": "letter"} 
+
+ , 
+{ 
+"frequencyRank": "192","word": "mother"} 
+
+ , 
+{ 
+"frequencyRank": "193","word": "answer"} 
+
+ , 
+{ 
+"frequencyRank": "194","word": "found"} 
+
+ , 
+{ 
+"frequencyRank": "195","word": "study"} 
+
+ , 
+{ 
+"frequencyRank": "196","word": "still"} 
+
+ , 
+{ 
+"frequencyRank": "197","word": "learn"} 
+
+ , 
+{ 
+"frequencyRank": "198","word": "should"} 
+
+ , 
+{ 
+"frequencyRank": "199","word": "America"} 
+
+ , 
+{ 
+"frequencyRank": "200","word": "world"} 
+
+ , 
+{ 
+"frequencyRank": "201","word": "high"} 
+
+ , 
+{ 
+"frequencyRank": "202","word": "every"} 
+
+ , 
+{ 
+"frequencyRank": "203","word": "near"} 
+
+ , 
+{ 
+"frequencyRank": "204","word": "add"} 
+
+ , 
+{ 
+"frequencyRank": "205","word": "food"} 
+
+ , 
+{ 
+"frequencyRank": "206","word": "between"} 
+
+ , 
+{ 
+"frequencyRank": "207","word": "own"} 
+
+ , 
+{ 
+"frequencyRank": "208","word": "below"} 
+
+ , 
+{ 
+"frequencyRank": "209","word": "country"} 
+
+ , 
+{ 
+"frequencyRank": "210","word": "plant"} 
+
+ , 
+{ 
+"frequencyRank": "211","word": "last"} 
+
+ , 
+{ 
+"frequencyRank": "212","word": "school"} 
+
+ , 
+{ 
+"frequencyRank": "213","word": "father"} 
+
+ , 
+{ 
+"frequencyRank": "214","word": "keep"} 
+
+ , 
+{ 
+"frequencyRank": "215","word": "tree"} 
+
+ , 
+{ 
+"frequencyRank": "216","word": "never"} 
+
+ , 
+{ 
+"frequencyRank": "217","word": "start"} 
+
+ , 
+{ 
+"frequencyRank": "218","word": "city"} 
+
+ , 
+{ 
+"frequencyRank": "219","word": "earth"} 
+
+ , 
+{ 
+"frequencyRank": "220","word": "eyes"} 
+
+ , 
+{ 
+"frequencyRank": "221","word": "light"} 
+
+ , 
+{ 
+"frequencyRank": "222","word": "thought"} 
+
+ , 
+{ 
+"frequencyRank": "223","word": "head"} 
+
+ , 
+{ 
+"frequencyRank": "224","word": "under"} 
+
+ , 
+{ 
+"frequencyRank": "225","word": "story"} 
+
+ , 
+{ 
+"frequencyRank": "226","word": "saw"} 
+
+ , 
+{ 
+"frequencyRank": "227","word": "left"} 
+
+ , 
+{ 
+"frequencyRank": "228","word": "donâ??t"} 
+
+ , 
+{ 
+"frequencyRank": "229","word": "few"} 
+
+ , 
+{ 
+"frequencyRank": "230","word": "while"} 
+
+ , 
+{ 
+"frequencyRank": "231","word": "along"} 
+
+ , 
+{ 
+"frequencyRank": "232","word": "might"} 
+
+ , 
+{ 
+"frequencyRank": "233","word": "close"} 
+
+ , 
+{ 
+"frequencyRank": "234","word": "something"} 
+
+ , 
+{ 
+"frequencyRank": "235","word": "seem"} 
+
+ , 
+{ 
+"frequencyRank": "236","word": "next"} 
+
+ , 
+{ 
+"frequencyRank": "237","word": "hard"} 
+
+ , 
+{ 
+"frequencyRank": "238","word": "open"} 
+
+ , 
+{ 
+"frequencyRank": "239","word": "example"} 
+
+ , 
+{ 
+"frequencyRank": "240","word": "begin"} 
+
+ , 
+{ 
+"frequencyRank": "241","word": "life"} 
+
+ , 
+{ 
+"frequencyRank": "242","word": "always"} 
+
+ , 
+{ 
+"frequencyRank": "243","word": "those"} 
+
+ , 
+{ 
+"frequencyRank": "244","word": "both"} 
+
+ , 
+{ 
+"frequencyRank": "245","word": "paper"} 
+
+ , 
+{ 
+"frequencyRank": "246","word": "together"} 
+
+ , 
+{ 
+"frequencyRank": "247","word": "got"} 
+
+ , 
+{ 
+"frequencyRank": "248","word": "group"} 
+
+ , 
+{ 
+"frequencyRank": "249","word": "often"} 
+
+ , 
+{ 
+"frequencyRank": "250","word": "run"} 
+
+ , 
+{ 
+"frequencyRank": "251","word": "important"} 
+
+ , 
+{ 
+"frequencyRank": "252","word": "until"} 
+
+ , 
+{ 
+"frequencyRank": "253","word": "children"} 
+
+ , 
+{ 
+"frequencyRank": "254","word": "side"} 
+
+ , 
+{ 
+"frequencyRank": "255","word": "feet"} 
+
+ , 
+{ 
+"frequencyRank": "256","word": "car"} 
+
+ , 
+{ 
+"frequencyRank": "257","word": "mile"} 
+
+ , 
+{ 
+"frequencyRank": "258","word": "night"} 
+
+ , 
+{ 
+"frequencyRank": "259","word": "walk"} 
+
+ , 
+{ 
+"frequencyRank": "260","word": "white"} 
+
+ , 
+{ 
+"frequencyRank": "261","word": "sea"} 
+
+ , 
+{ 
+"frequencyRank": "262","word": "began"} 
+
+ , 
+{ 
+"frequencyRank": "263","word": "grow"} 
+
+ , 
+{ 
+"frequencyRank": "264","word": "took"} 
+
+ , 
+{ 
+"frequencyRank": "265","word": "river"} 
+
+ , 
+{ 
+"frequencyRank": "266","word": "four"} 
+
+ , 
+{ 
+"frequencyRank": "267","word": "carry"} 
+
+ , 
+{ 
+"frequencyRank": "268","word": "state"} 
+
+ , 
+{ 
+"frequencyRank": "269","word": "once"} 
+
+ , 
+{ 
+"frequencyRank": "270","word": "book"} 
+
+ , 
+{ 
+"frequencyRank": "271","word": "hear"} 
+
+ , 
+{ 
+"frequencyRank": "272","word": "stop"} 
+
+ , 
+{ 
+"frequencyRank": "273","word": "without"} 
+
+ , 
+{ 
+"frequencyRank": "274","word": "second"} 
+
+ , 
+{ 
+"frequencyRank": "275","word": "late"} 
+
+ , 
+{ 
+"frequencyRank": "276","word": "miss"} 
+
+ , 
+{ 
+"frequencyRank": "277","word": "idea"} 
+
+ , 
+{ 
+"frequencyRank": "278","word": "enough"} 
+
+ , 
+{ 
+"frequencyRank": "279","word": "eat"} 
+
+ , 
+{ 
+"frequencyRank": "280","word": "face"} 
+
+ , 
+{ 
+"frequencyRank": "281","word": "watch"} 
+
+ , 
+{ 
+"frequencyRank": "282","word": "far"} 
+
+ , 
+{ 
+"frequencyRank": "283","word": "Indian"} 
+
+ , 
+{ 
+"frequencyRank": "284","word": "real"} 
+
+ , 
+{ 
+"frequencyRank": "285","word": "almost"} 
+
+ , 
+{ 
+"frequencyRank": "286","word": "let"} 
+
+ , 
+{ 
+"frequencyRank": "287","word": "above"} 
+
+ , 
+{ 
+"frequencyRank": "288","word": "girl"} 
+
+ , 
+{ 
+"frequencyRank": "289","word": "sometimes"} 
+
+ , 
+{ 
+"frequencyRank": "290","word": "mountains"} 
+
+ , 
+{ 
+"frequencyRank": "291","word": "cut"} 
+
+ , 
+{ 
+"frequencyRank": "292","word": "young"} 
+
+ , 
+{ 
+"frequencyRank": "293","word": "talk"} 
+
+ , 
+{ 
+"frequencyRank": "294","word": "soon"} 
+
+ , 
+{ 
+"frequencyRank": "295","word": "list"} 
+
+ , 
+{ 
+"frequencyRank": "296","word": "song"} 
+
+ , 
+{ 
+"frequencyRank": "297","word": "being"} 
+
+ , 
+{ 
+"frequencyRank": "298","word": "leave"} 
+
+ , 
+{ 
+"frequencyRank": "299","word": "family"} 
+
+ , 
+{ 
+"frequencyRank": "300","word": "it's"} 
+
+ , 
+{ 
+"frequencyRank": "301","word": "body"} 
+
+ , 
+{ 
+"frequencyRank": "302","word": "music"} 
+
+ , 
+{ 
+"frequencyRank": "303","word": "color"} 
+
+ , 
+{ 
+"frequencyRank": "304","word": "stand"} 
+
+ , 
+{ 
+"frequencyRank": "305","word": "sun"} 
+
+ , 
+{ 
+"frequencyRank": "306","word": "questions"} 
+
+ , 
+{ 
+"frequencyRank": "307","word": "fish"} 
+
+ , 
+{ 
+"frequencyRank": "308","word": "area"} 
+
+ , 
+{ 
+"frequencyRank": "309","word": "mark"} 
+
+ , 
+{ 
+"frequencyRank": "310","word": "dog"} 
+
+ , 
+{ 
+"frequencyRank": "311","word": "horse"} 
+
+ , 
+{ 
+"frequencyRank": "312","word": "birds"} 
+
+ , 
+{ 
+"frequencyRank": "313","word": "problem"} 
+
+ , 
+{ 
+"frequencyRank": "314","word": "complete"} 
+
+ , 
+{ 
+"frequencyRank": "315","word": "room"} 
+
+ , 
+{ 
+"frequencyRank": "316","word": "knew"} 
+
+ , 
+{ 
+"frequencyRank": "317","word": "since"} 
+
+ , 
+{ 
+"frequencyRank": "318","word": "ever"} 
+
+ , 
+{ 
+"frequencyRank": "319","word": "piece"} 
+
+ , 
+{ 
+"frequencyRank": "320","word": "told"} 
+
+ , 
+{ 
+"frequencyRank": "321","word": "usually"} 
+
+ , 
+{ 
+"frequencyRank": "322","word": "didn"} 
+
+ , 
+{ 
+"frequencyRank": "323","word": "â??"} 
+
+ , 
+{ 
+"frequencyRank": "324","word": "t"} 
+
+ , 
+{ 
+"frequencyRank": "325","word": "friends"} 
+
+ , 
+{ 
+"frequencyRank": "326","word": "easy"} 
+
+ , 
+{ 
+"frequencyRank": "327","word": "heard"} 
+
+ , 
+{ 
+"frequencyRank": "328","word": "order"} 
+
+ , 
+{ 
+"frequencyRank": "329","word": "red"} 
+
+ , 
+{ 
+"frequencyRank": "330","word": "door"} 
+
+ , 
+{ 
+"frequencyRank": "331","word": "sure"} 
+
+ , 
+{ 
+"frequencyRank": "332","word": "become"} 
+
+ , 
+{ 
+"frequencyRank": "333","word": "top"} 
+
+ , 
+{ 
+"frequencyRank": "334","word": "ship"} 
+
+ , 
+{ 
+"frequencyRank": "335","word": "across"} 
+
+ , 
+{ 
+"frequencyRank": "336","word": "today"} 
+
+ , 
+{ 
+"frequencyRank": "337","word": "during"} 
+
+ , 
+{ 
+"frequencyRank": "338","word": "short"} 
+
+ , 
+{ 
+"frequencyRank": "339","word": "better"} 
+
+ , 
+{ 
+"frequencyRank": "340","word": "best"} 
+
+ , 
+{ 
+"frequencyRank": "341","word": "however"} 
+
+ , 
+{ 
+"frequencyRank": "342","word": "low"} 
+
+ , 
+{ 
+"frequencyRank": "343","word": "hours"} 
+
+ , 
+{ 
+"frequencyRank": "344","word": "black"} 
+
+ , 
+{ 
+"frequencyRank": "345","word": "products"} 
+
+ , 
+{ 
+"frequencyRank": "346","word": "happened"} 
+
+ , 
+{ 
+"frequencyRank": "347","word": "whole"} 
+
+ , 
+{ 
+"frequencyRank": "348","word": "measure"} 
+
+ , 
+{ 
+"frequencyRank": "349","word": "remember"} 
+
+ , 
+{ 
+"frequencyRank": "350","word": "early"} 
+
+ , 
+{ 
+"frequencyRank": "351","word": "waves"} 
+
+ , 
+{ 
+"frequencyRank": "352","word": "reached"} 
+
+ , 
+{ 
+"frequencyRank": "353","word": "listen"} 
+
+ , 
+{ 
+"frequencyRank": "354","word": "wind"} 
+
+ , 
+{ 
+"frequencyRank": "355","word": "rock"} 
+
+ , 
+{ 
+"frequencyRank": "356","word": "space"} 
+
+ , 
+{ 
+"frequencyRank": "357","word": "covered"} 
+
+ , 
+{ 
+"frequencyRank": "358","word": "fast"} 
+
+ , 
+{ 
+"frequencyRank": "359","word": "several"} 
+
+ , 
+{ 
+"frequencyRank": "360","word": "hold"} 
+
+ , 
+{ 
+"frequencyRank": "361","word": "himself"} 
+
+ , 
+{ 
+"frequencyRank": "362","word": "toward"} 
+
+ , 
+{ 
+"frequencyRank": "363","word": "five"} 
+
+ , 
+{ 
+"frequencyRank": "364","word": "step"} 
+
+ , 
+{ 
+"frequencyRank": "365","word": "morning"} 
+
+ , 
+{ 
+"frequencyRank": "366","word": "passed"} 
+
+ , 
+{ 
+"frequencyRank": "367","word": "vowel"} 
+
+ , 
+{ 
+"frequencyRank": "368","word": "true"} 
+
+ , 
+{ 
+"frequencyRank": "369","word": "hundred"} 
+
+ , 
+{ 
+"frequencyRank": "370","word": "against"} 
+
+ , 
+{ 
+"frequencyRank": "371","word": "pattern"} 
+
+ , 
+{ 
+"frequencyRank": "372","word": "numeral"} 
+
+ , 
+{ 
+"frequencyRank": "373","word": "table"} 
+
+ , 
+{ 
+"frequencyRank": "374","word": "north"} 
+
+ , 
+{ 
+"frequencyRank": "375","word": "slowly"} 
+
+ , 
+{ 
+"frequencyRank": "376","word": "money"} 
+
+ , 
+{ 
+"frequencyRank": "377","word": "map"} 
+
+ , 
+{ 
+"frequencyRank": "378","word": "farm"} 
+
+ , 
+{ 
+"frequencyRank": "379","word": "pulled"} 
+
+ , 
+{ 
+"frequencyRank": "380","word": "draw"} 
+
+ , 
+{ 
+"frequencyRank": "381","word": "voice"} 
+
+ , 
+{ 
+"frequencyRank": "382","word": "seen"} 
+
+ , 
+{ 
+"frequencyRank": "383","word": "cold"} 
+
+ , 
+{ 
+"frequencyRank": "384","word": "cried"} 
+
+ , 
+{ 
+"frequencyRank": "385","word": "plan"} 
+
+ , 
+{ 
+"frequencyRank": "386","word": "notice"} 
+
+ , 
+{ 
+"frequencyRank": "387","word": "south"} 
+
+ , 
+{ 
+"frequencyRank": "388","word": "sing"} 
+
+ , 
+{ 
+"frequencyRank": "389","word": "war"} 
+
+ , 
+{ 
+"frequencyRank": "390","word": "ground"} 
+
+ , 
+{ 
+"frequencyRank": "391","word": "fall"} 
+
+ , 
+{ 
+"frequencyRank": "392","word": "king"} 
+
+ , 
+{ 
+"frequencyRank": "393","word": "town"} 
+
+ , 
+{ 
+"frequencyRank": "394","word": "Iâ??ll"} 
+
+ , 
+{ 
+"frequencyRank": "395","word": "unit"} 
+
+ , 
+{ 
+"frequencyRank": "396","word": "figure"} 
+
+ , 
+{ 
+"frequencyRank": "397","word": "certain"} 
+
+ , 
+{ 
+"frequencyRank": "398","word": "field"} 
+
+ , 
+{ 
+"frequencyRank": "399","word": "travel"} 
+
+ , 
+{ 
+"frequencyRank": "400","word": "wood"} 
+
+ , 
+{ 
+"frequencyRank": "401","word": "fire"} 
+
+ , 
+{ 
+"frequencyRank": "402","word": "upon"} 
+
+ , 
+{ 
+"frequencyRank": "403","word": "done"} 
+
+ , 
+{ 
+"frequencyRank": "404","word": "English"} 
+
+ , 
+{ 
+"frequencyRank": "405","word": "road"} 
+
+ , 
+{ 
+"frequencyRank": "406","word": "half"} 
+
+ , 
+{ 
+"frequencyRank": "407","word": "ten"} 
+
+ , 
+{ 
+"frequencyRank": "408","word": "fly"} 
+
+ , 
+{ 
+"frequencyRank": "409","word": "gave"} 
+
+ , 
+{ 
+"frequencyRank": "410","word": "box"} 
+
+ , 
+{ 
+"frequencyRank": "411","word": "finally"} 
+
+ , 
+{ 
+"frequencyRank": "412","word": "wait"} 
+
+ , 
+{ 
+"frequencyRank": "413","word": "correct"} 
+
+ , 
+{ 
+"frequencyRank": "414","word": "oh"} 
+
+ , 
+{ 
+"frequencyRank": "415","word": "quickly"} 
+
+ , 
+{ 
+"frequencyRank": "416","word": "person"} 
+
+ , 
+{ 
+"frequencyRank": "417","word": "became"} 
+
+ , 
+{ 
+"frequencyRank": "418","word": "shown"} 
+
+ , 
+{ 
+"frequencyRank": "419","word": "minutes"} 
+
+ , 
+{ 
+"frequencyRank": "420","word": "strong"} 
+
+ , 
+{ 
+"frequencyRank": "421","word": "verb"} 
+
+ , 
+{ 
+"frequencyRank": "422","word": "stars"} 
+
+ , 
+{ 
+"frequencyRank": "423","word": "front"} 
+
+ , 
+{ 
+"frequencyRank": "424","word": "feel"} 
+
+ , 
+{ 
+"frequencyRank": "425","word": "fact"} 
+
+ , 
+{ 
+"frequencyRank": "426","word": "inches"} 
+
+ , 
+{ 
+"frequencyRank": "427","word": "street"} 
+
+ , 
+{ 
+"frequencyRank": "428","word": "decided"} 
+
+ , 
+{ 
+"frequencyRank": "429","word": "contain"} 
+
+ , 
+{ 
+"frequencyRank": "430","word": "course"} 
+
+ , 
+{ 
+"frequencyRank": "431","word": "surface"} 
+
+ , 
+{ 
+"frequencyRank": "432","word": "produce"} 
+
+ , 
+{ 
+"frequencyRank": "433","word": "building"} 
+
+ , 
+{ 
+"frequencyRank": "434","word": "ocean"} 
+
+ , 
+{ 
+"frequencyRank": "435","word": "class"} 
+
+ , 
+{ 
+"frequencyRank": "436","word": "note"} 
+
+ , 
+{ 
+"frequencyRank": "437","word": "nothing"} 
+
+ , 
+{ 
+"frequencyRank": "438","word": "rest"} 
+
+ , 
+{ 
+"frequencyRank": "439","word": "carefully"} 
+
+ , 
+{ 
+"frequencyRank": "440","word": "scientists"} 
+
+ , 
+{ 
+"frequencyRank": "441","word": "inside"} 
+
+ , 
+{ 
+"frequencyRank": "442","word": "wheels"} 
+
+ , 
+{ 
+"frequencyRank": "443","word": "stay"} 
+
+ , 
+{ 
+"frequencyRank": "444","word": "green"} 
+
+ , 
+{ 
+"frequencyRank": "445","word": "known"} 
+
+ , 
+{ 
+"frequencyRank": "446","word": "island"} 
+
+ , 
+{ 
+"frequencyRank": "447","word": "week"} 
+
+ , 
+{ 
+"frequencyRank": "448","word": "less"} 
+
+ , 
+{ 
+"frequencyRank": "449","word": "machine"} 
+
+ , 
+{ 
+"frequencyRank": "450","word": "base"} 
+
+ , 
+{ 
+"frequencyRank": "451","word": "ago"} 
+
+ , 
+{ 
+"frequencyRank": "452","word": "stood"} 
+
+ , 
+{ 
+"frequencyRank": "453","word": "plane"} 
+
+ , 
+{ 
+"frequencyRank": "454","word": "system"} 
+
+ , 
+{ 
+"frequencyRank": "455","word": "behind"} 
+
+ , 
+{ 
+"frequencyRank": "456","word": "ran"} 
+
+ , 
+{ 
+"frequencyRank": "457","word": "round"} 
+
+ , 
+{ 
+"frequencyRank": "458","word": "boat"} 
+
+ , 
+{ 
+"frequencyRank": "459","word": "game"} 
+
+ , 
+{ 
+"frequencyRank": "460","word": "force"} 
+
+ , 
+{ 
+"frequencyRank": "461","word": "brought"} 
+
+ , 
+{ 
+"frequencyRank": "462","word": "understand"} 
+
+ , 
+{ 
+"frequencyRank": "463","word": "warm"} 
+
+ , 
+{ 
+"frequencyRank": "464","word": "common"} 
+
+ , 
+{ 
+"frequencyRank": "465","word": "bring"} 
+
+ , 
+{ 
+"frequencyRank": "466","word": "explain"} 
+
+ , 
+{ 
+"frequencyRank": "467","word": "dry"} 
+
+ , 
+{ 
+"frequencyRank": "468","word": "though"} 
+
+ , 
+{ 
+"frequencyRank": "469","word": "language"} 
+
+ , 
+{ 
+"frequencyRank": "470","word": "shape"} 
+
+ , 
+{ 
+"frequencyRank": "471","word": "deep"} 
+
+ , 
+{ 
+"frequencyRank": "472","word": "thousands"} 
+
+ , 
+{ 
+"frequencyRank": "473","word": "yes"} 
+
+ , 
+{ 
+"frequencyRank": "474","word": "clear"} 
+
+ , 
+{ 
+"frequencyRank": "475","word": "equation"} 
+
+ , 
+{ 
+"frequencyRank": "476","word": "yet"} 
+
+ , 
+{ 
+"frequencyRank": "477","word": "government"} 
+
+ , 
+{ 
+"frequencyRank": "478","word": "filled"} 
+
+ , 
+{ 
+"frequencyRank": "479","word": "heat"} 
+
+ , 
+{ 
+"frequencyRank": "480","word": "full"} 
+
+ , 
+{ 
+"frequencyRank": "481","word": "hot"} 
+
+ , 
+{ 
+"frequencyRank": "482","word": "check"} 
+
+ , 
+{ 
+"frequencyRank": "483","word": "object"} 
+
+ , 
+{ 
+"frequencyRank": "484","word": "am"} 
+
+ , 
+{ 
+"frequencyRank": "485","word": "rule"} 
+
+ , 
+{ 
+"frequencyRank": "486","word": "among"} 
+
+ , 
+{ 
+"frequencyRank": "487","word": "noun"} 
+
+ , 
+{ 
+"frequencyRank": "488","word": "power"} 
+
+ , 
+{ 
+"frequencyRank": "489","word": "cannot"} 
+
+ , 
+{ 
+"frequencyRank": "490","word": "able"} 
+
+ , 
+{ 
+"frequencyRank": "491","word": "six"} 
+
+ , 
+{ 
+"frequencyRank": "492","word": "size"} 
+
+ , 
+{ 
+"frequencyRank": "493","word": "dark"} 
+
+ , 
+{ 
+"frequencyRank": "494","word": "ball"} 
+
+ , 
+{ 
+"frequencyRank": "495","word": "material"} 
+
+ , 
+{ 
+"frequencyRank": "496","word": "special"} 
+
+ , 
+{ 
+"frequencyRank": "497","word": "heavy"} 
+
+ , 
+{ 
+"frequencyRank": "498","word": "fine"} 
+
+ , 
+{ 
+"frequencyRank": "499","word": "pair"} 
+
+ , 
+{ 
+"frequencyRank": "500","word": "circle"} 
+
+ , 
+{ 
+"frequencyRank": "501","word": "include"} 
+
+ , 
+{ 
+"frequencyRank": "502","word": "built"} 
+
+ , 
+{ 
+"frequencyRank": "503","word": "canâ??t"} 
+
+ , 
+{ 
+"frequencyRank": "504","word": "matter"} 
+
+ , 
+{ 
+"frequencyRank": "505","word": "square"} 
+
+ , 
+{ 
+"frequencyRank": "506","word": "syllables"} 
+
+ , 
+{ 
+"frequencyRank": "507","word": "perhaps"} 
+
+ , 
+{ 
+"frequencyRank": "508","word": "bill"} 
+
+ , 
+{ 
+"frequencyRank": "509","word": "felt"} 
+
+ , 
+{ 
+"frequencyRank": "510","word": "suddenly"} 
+
+ , 
+{ 
+"frequencyRank": "511","word": "test"} 
+
+ , 
+{ 
+"frequencyRank": "512","word": "direction"} 
+
+ , 
+{ 
+"frequencyRank": "513","word": "center"} 
+
+ , 
+{ 
+"frequencyRank": "514","word": "farmers"} 
+
+ , 
+{ 
+"frequencyRank": "515","word": "ready"} 
+
+ , 
+{ 
+"frequencyRank": "516","word": "anything"} 
+
+ , 
+{ 
+"frequencyRank": "517","word": "divided"} 
+
+ , 
+{ 
+"frequencyRank": "518","word": "general"} 
+
+ , 
+{ 
+"frequencyRank": "519","word": "energy"} 
+
+ , 
+{ 
+"frequencyRank": "520","word": "subject"} 
+
+ , 
+{ 
+"frequencyRank": "521","word": "Europe"} 
+
+ , 
+{ 
+"frequencyRank": "522","word": "moon"} 
+
+ , 
+{ 
+"frequencyRank": "523","word": "region"} 
+
+ , 
+{ 
+"frequencyRank": "524","word": "return"} 
+
+ , 
+{ 
+"frequencyRank": "525","word": "believe"} 
+
+ , 
+{ 
+"frequencyRank": "526","word": "dance"} 
+
+ , 
+{ 
+"frequencyRank": "527","word": "members"} 
+
+ , 
+{ 
+"frequencyRank": "528","word": "picked"} 
+
+ , 
+{ 
+"frequencyRank": "529","word": "simple"} 
+
+ , 
+{ 
+"frequencyRank": "530","word": "cells"} 
+
+ , 
+{ 
+"frequencyRank": "531","word": "paint"} 
+
+ , 
+{ 
+"frequencyRank": "532","word": "mind"} 
+
+ , 
+{ 
+"frequencyRank": "533","word": "love"} 
+
+ , 
+{ 
+"frequencyRank": "534","word": "cause"} 
+
+ , 
+{ 
+"frequencyRank": "535","word": "rain"} 
+
+ , 
+{ 
+"frequencyRank": "536","word": "exercise"} 
+
+ , 
+{ 
+"frequencyRank": "537","word": "eggs"} 
+
+ , 
+{ 
+"frequencyRank": "538","word": "train"} 
+
+ , 
+{ 
+"frequencyRank": "539","word": "blue"} 
+
+ , 
+{ 
+"frequencyRank": "540","word": "wish"} 
+
+ , 
+{ 
+"frequencyRank": "541","word": "drop"} 
+
+ , 
+{ 
+"frequencyRank": "542","word": "developed"} 
+
+ , 
+{ 
+"frequencyRank": "543","word": "window"} 
+
+ , 
+{ 
+"frequencyRank": "544","word": "difference"} 
+
+ , 
+{ 
+"frequencyRank": "545","word": "distance"} 
+
+ , 
+{ 
+"frequencyRank": "546","word": "heart"} 
+
+ , 
+{ 
+"frequencyRank": "547","word": "site"} 
+
+ , 
+{ 
+"frequencyRank": "548","word": "sum"} 
+
+ , 
+{ 
+"frequencyRank": "549","word": "summer"} 
+
+ , 
+{ 
+"frequencyRank": "550","word": "wall"} 
+
+ , 
+{ 
+"frequencyRank": "551","word": "forest"} 
+
+ , 
+{ 
+"frequencyRank": "552","word": "probably"} 
+
+ , 
+{ 
+"frequencyRank": "553","word": "legs"} 
+
+ , 
+{ 
+"frequencyRank": "554","word": "sat"} 
+
+ , 
+{ 
+"frequencyRank": "555","word": "main"} 
+
+ , 
+{ 
+"frequencyRank": "556","word": "winter"} 
+
+ , 
+{ 
+"frequencyRank": "557","word": "wide"} 
+
+ , 
+{ 
+"frequencyRank": "558","word": "written"} 
+
+ , 
+{ 
+"frequencyRank": "559","word": "length"} 
+
+ , 
+{ 
+"frequencyRank": "560","word": "reason"} 
+
+ , 
+{ 
+"frequencyRank": "561","word": "kept"} 
+
+ , 
+{ 
+"frequencyRank": "562","word": "interest"} 
+
+ , 
+{ 
+"frequencyRank": "563","word": "arms"} 
+
+ , 
+{ 
+"frequencyRank": "564","word": "brother"} 
+
+ , 
+{ 
+"frequencyRank": "565","word": "race"} 
+
+ , 
+{ 
+"frequencyRank": "566","word": "present"} 
+
+ , 
+{ 
+"frequencyRank": "567","word": "beautiful"} 
+
+ , 
+{ 
+"frequencyRank": "568","word": "store"} 
+
+ , 
+{ 
+"frequencyRank": "569","word": "job"} 
+
+ , 
+{ 
+"frequencyRank": "570","word": "edge"} 
+
+ , 
+{ 
+"frequencyRank": "571","word": "past"} 
+
+ , 
+{ 
+"frequencyRank": "572","word": "sign"} 
+
+ , 
+{ 
+"frequencyRank": "573","word": "record"} 
+
+ , 
+{ 
+"frequencyRank": "574","word": "finished"} 
+
+ , 
+{ 
+"frequencyRank": "575","word": "discovered"} 
+
+ , 
+{ 
+"frequencyRank": "576","word": "wild"} 
+
+ , 
+{ 
+"frequencyRank": "577","word": "happy"} 
+
+ , 
+{ 
+"frequencyRank": "578","word": "beside"} 
+
+ , 
+{ 
+"frequencyRank": "579","word": "gone"} 
+
+ , 
+{ 
+"frequencyRank": "580","word": "sky"} 
+
+ , 
+{ 
+"frequencyRank": "581","word": "grass"} 
+
+ , 
+{ 
+"frequencyRank": "582","word": "million"} 
+
+ , 
+{ 
+"frequencyRank": "583","word": "west"} 
+
+ , 
+{ 
+"frequencyRank": "584","word": "lay"} 
+
+ , 
+{ 
+"frequencyRank": "585","word": "weather"} 
+
+ , 
+{ 
+"frequencyRank": "586","word": "root"} 
+
+ , 
+{ 
+"frequencyRank": "587","word": "instruments"} 
+
+ , 
+{ 
+"frequencyRank": "588","word": "meet"} 
+
+ , 
+{ 
+"frequencyRank": "589","word": "third"} 
+
+ , 
+{ 
+"frequencyRank": "590","word": "months"} 
+
+ , 
+{ 
+"frequencyRank": "591","word": "paragraph"} 
+
+ , 
+{ 
+"frequencyRank": "592","word": "raised"} 
+
+ , 
+{ 
+"frequencyRank": "593","word": "represent"} 
+
+ , 
+{ 
+"frequencyRank": "594","word": "soft"} 
+
+ , 
+{ 
+"frequencyRank": "595","word": "whether"} 
+
+ , 
+{ 
+"frequencyRank": "596","word": "clothes"} 
+
+ , 
+{ 
+"frequencyRank": "597","word": "flowers"} 
+
+ , 
+{ 
+"frequencyRank": "598","word": "shall"} 
+
+ , 
+{ 
+"frequencyRank": "599","word": "teacher"} 
+
+ , 
+{ 
+"frequencyRank": "600","word": "held"} 
+
+ , 
+{ 
+"frequencyRank": "601","word": "describe"} 
+
+ , 
+{ 
+"frequencyRank": "602","word": "drive"} 
+
+ , 
+{ 
+"frequencyRank": "603","word": "cross"} 
+
+ , 
+{ 
+"frequencyRank": "604","word": "speak"} 
+
+ , 
+{ 
+"frequencyRank": "605","word": "solve"} 
+
+ , 
+{ 
+"frequencyRank": "606","word": "appear"} 
+
+ , 
+{ 
+"frequencyRank": "607","word": "metal"} 
+
+ , 
+{ 
+"frequencyRank": "608","word": "son"} 
+
+ , 
+{ 
+"frequencyRank": "609","word": "either"} 
+
+ , 
+{ 
+"frequencyRank": "610","word": "ice"} 
+
+ , 
+{ 
+"frequencyRank": "611","word": "sleep"} 
+
+ , 
+{ 
+"frequencyRank": "612","word": "village"} 
+
+ , 
+{ 
+"frequencyRank": "613","word": "factors"} 
+
+ , 
+{ 
+"frequencyRank": "614","word": "result"} 
+
+ , 
+{ 
+"frequencyRank": "615","word": "jumped"} 
+
+ , 
+{ 
+"frequencyRank": "616","word": "snow"} 
+
+ , 
+{ 
+"frequencyRank": "617","word": "ride"} 
+
+ , 
+{ 
+"frequencyRank": "618","word": "care"} 
+
+ , 
+{ 
+"frequencyRank": "619","word": "floor"} 
+
+ , 
+{ 
+"frequencyRank": "620","word": "hill"} 
+
+ , 
+{ 
+"frequencyRank": "621","word": "pushed"} 
+
+ , 
+{ 
+"frequencyRank": "622","word": "baby"} 
+
+ , 
+{ 
+"frequencyRank": "623","word": "buy"} 
+
+ , 
+{ 
+"frequencyRank": "624","word": "century"} 
+
+ , 
+{ 
+"frequencyRank": "625","word": "outside"} 
+
+ , 
+{ 
+"frequencyRank": "626","word": "everything"} 
+
+ , 
+{ 
+"frequencyRank": "627","word": "tall"} 
+
+ , 
+{ 
+"frequencyRank": "628","word": "already"} 
+
+ , 
+{ 
+"frequencyRank": "629","word": "instead"} 
+
+ , 
+{ 
+"frequencyRank": "630","word": "phrase"} 
+
+ , 
+{ 
+"frequencyRank": "631","word": "soil"} 
+
+ , 
+{ 
+"frequencyRank": "632","word": "bed"} 
+
+ , 
+{ 
+"frequencyRank": "633","word": "copy"} 
+
+ , 
+{ 
+"frequencyRank": "634","word": "free"} 
+
+ , 
+{ 
+"frequencyRank": "635","word": "hope"} 
+
+ , 
+{ 
+"frequencyRank": "636","word": "spring"} 
+
+ , 
+{ 
+"frequencyRank": "637","word": "case"} 
+
+ , 
+{ 
+"frequencyRank": "638","word": "laughed"} 
+
+ , 
+{ 
+"frequencyRank": "639","word": "nation"} 
+
+ , 
+{ 
+"frequencyRank": "640","word": "quite"} 
+
+ , 
+{ 
+"frequencyRank": "641","word": "type"} 
+
+ , 
+{ 
+"frequencyRank": "642","word": "themselves"} 
+
+ , 
+{ 
+"frequencyRank": "643","word": "temperature"} 
+
+ , 
+{ 
+"frequencyRank": "644","word": "bright"} 
+
+ , 
+{ 
+"frequencyRank": "645","word": "lead"} 
+
+ , 
+{ 
+"frequencyRank": "646","word": "everyone"} 
+
+ , 
+{ 
+"frequencyRank": "647","word": "method"} 
+
+ , 
+{ 
+"frequencyRank": "648","word": "section"} 
+
+ , 
+{ 
+"frequencyRank": "649","word": "lake"} 
+
+ , 
+{ 
+"frequencyRank": "650","word": "iron"} 
+
+ , 
+{ 
+"frequencyRank": "651","word": "within"} 
+
+ , 
+{ 
+"frequencyRank": "652","word": "dictionary"} 
+
+ , 
+{ 
+"frequencyRank": "653","word": "hair"} 
+
+ , 
+{ 
+"frequencyRank": "654","word": "age"} 
+
+ , 
+{ 
+"frequencyRank": "655","word": "amount"} 
+
+ , 
+{ 
+"frequencyRank": "656","word": "scale"} 
+
+ , 
+{ 
+"frequencyRank": "657","word": "pounds"} 
+
+ , 
+{ 
+"frequencyRank": "658","word": "although"} 
+
+ , 
+{ 
+"frequencyRank": "659","word": "per"} 
+
+ , 
+{ 
+"frequencyRank": "660","word": "broken"} 
+
+ , 
+{ 
+"frequencyRank": "661","word": "mome"} 
+
+ , 
+{ 
+"frequencyRank": "662","word": "possible"} 
+
+ , 
+{ 
+"frequencyRank": "663","word": "gold"} 
+
+ , 
+{ 
+"frequencyRank": "664","word": "milk"} 
+
+ , 
+{ 
+"frequencyRank": "665","word": "quiet"} 
+
+ , 
+{ 
+"frequencyRank": "666","word": "natural"} 
+
+ , 
+{ 
+"frequencyRank": "667","word": "lot"} 
+
+ , 
+{ 
+"frequencyRank": "668","word": "stone"} 
+
+ , 
+{ 
+"frequencyRank": "669","word": "act"} 
+
+ , 
+{ 
+"frequencyRank": "670","word": "build"} 
+
+ , 
+{ 
+"frequencyRank": "671","word": "middle"} 
+
+ , 
+{ 
+"frequencyRank": "672","word": "speed"} 
+
+ , 
+{ 
+"frequencyRank": "673","word": "count"} 
+
+ , 
+{ 
+"frequencyRank": "674","word": "consonant"} 
+
+ , 
+{ 
+"frequencyRank": "675","word": "someone"} 
+
+ , 
+{ 
+"frequencyRank": "676","word": "sail"} 
+
+ , 
+{ 
+"frequencyRank": "677","word": "rolled"} 
+
+ , 
+{ 
+"frequencyRank": "678","word": "bear"} 
+
+ , 
+{ 
+"frequencyRank": "679","word": "wonder"} 
+
+ , 
+{ 
+"frequencyRank": "680","word": "smiled"} 
+
+ , 
+{ 
+"frequencyRank": "681","word": "angle"} 
+
+ , 
+{ 
+"frequencyRank": "682","word": "fraction"} 
+
+ , 
+{ 
+"frequencyRank": "683","word": "Africa"} 
+
+ , 
+{ 
+"frequencyRank": "684","word": "killed"} 
+
+ , 
+{ 
+"frequencyRank": "685","word": "melody"} 
+
+ , 
+{ 
+"frequencyRank": "686","word": "bottom"} 
+
+ , 
+{ 
+"frequencyRank": "687","word": "trip"} 
+
+ , 
+{ 
+"frequencyRank": "688","word": "hole"} 
+
+ , 
+{ 
+"frequencyRank": "689","word": "poor"} 
+
+ , 
+{ 
+"frequencyRank": "690","word": "let"} 
+
+ , 
+{ 
+"frequencyRank": "691","word": "â??"} 
+
+ , 
+{ 
+"frequencyRank": "692","word": "s"} 
+
+ , 
+{ 
+"frequencyRank": "693","word": "fight"} 
+
+ , 
+{ 
+"frequencyRank": "694","word": "surprise"} 
+
+ , 
+{ 
+"frequencyRank": "695","word": "French"} 
+
+ , 
+{ 
+"frequencyRank": "696","word": "died"} 
+
+ , 
+{ 
+"frequencyRank": "697","word": "beat"} 
+
+ , 
+{ 
+"frequencyRank": "698","word": "exactl"} 
+
+ , 
+{ 
+"frequencyRank": "699","word": "y"} 
+
+ , 
+{ 
+"frequencyRank": "700","word": "remain"} 
+
+ , 
+{ 
+"frequencyRank": "701","word": "dress"} 
+
+ , 
+{ 
+"frequencyRank": "702","word": "cat"} 
+
+ , 
+{ 
+"frequencyRank": "703","word": "couldn"} 
+
+ , 
+{ 
+"frequencyRank": "704","word": "â??"} 
+
+ , 
+{ 
+"frequencyRank": "705","word": "t"} 
+
+ , 
+{ 
+"frequencyRank": "706","word": "fingers"} 
+
+ , 
+{ 
+"frequencyRank": "707","word": "row"} 
+
+ , 
+{ 
+"frequencyRank": "708","word": "least"} 
+
+ , 
+{ 
+"frequencyRank": "709","word": "catch"} 
+
+ , 
+{ 
+"frequencyRank": "710","word": "climbed"} 
+
+ , 
+{ 
+"frequencyRank": "711","word": "wrote"} 
+
+ , 
+{ 
+"frequencyRank": "712","word": "shouted"} 
+
+ , 
+{ 
+"frequencyRank": "713","word": "continued"} 
+
+ , 
+{ 
+"frequencyRank": "714","word": "itself"} 
+
+ , 
+{ 
+"frequencyRank": "715","word": "else"} 
+
+ , 
+{ 
+"frequencyRank": "716","word": "plains"} 
+
+ , 
+{ 
+"frequencyRank": "717","word": "gas"} 
+
+ , 
+{ 
+"frequencyRank": "718","word": "England"} 
+
+ , 
+{ 
+"frequencyRank": "719","word": "burning"} 
+
+ , 
+{ 
+"frequencyRank": "720","word": "design"} 
+
+ , 
+{ 
+"frequencyRank": "721","word": "joined"} 
+
+ , 
+{ 
+"frequencyRank": "722","word": "foot"} 
+
+ , 
+{ 
+"frequencyRank": "723","word": "law"} 
+
+ , 
+{ 
+"frequencyRank": "724","word": "ears"} 
+
+ , 
+{ 
+"frequencyRank": "725","word": "glass"} 
+
+ , 
+{ 
+"frequencyRank": "726","word": "you"} 
+
+ , 
+{ 
+"frequencyRank": "727","word": "â??re"} 
+
+ , 
+{ 
+"frequencyRank": "728","word": "grew"} 
+
+ , 
+{ 
+"frequencyRank": "729","word": "skin"} 
+
+ , 
+{ 
+"frequencyRank": "730","word": "valley"} 
+
+ , 
+{ 
+"frequencyRank": "731","word": "cents"} 
+
+ , 
+{ 
+"frequencyRank": "732","word": "key"} 
+
+ , 
+{ 
+"frequencyRank": "733","word": "president"} 
+
+ , 
+{ 
+"frequencyRank": "734","word": "brown"} 
+
+ , 
+{ 
+"frequencyRank": "735","word": "trouble"} 
+
+ , 
+{ 
+"frequencyRank": "736","word": "cool"} 
+
+ , 
+{ 
+"frequencyRank": "737","word": "cloud"} 
+
+ , 
+{ 
+"frequencyRank": "738","word": "lost"} 
+
+ , 
+{ 
+"frequencyRank": "739","word": "sent"} 
+
+ , 
+{ 
+"frequencyRank": "740","word": "symbols"} 
+
+ , 
+{ 
+"frequencyRank": "741","word": "wear"} 
+
+ , 
+{ 
+"frequencyRank": "742","word": "bad"} 
+
+ , 
+{ 
+"frequencyRank": "743","word": "save"} 
+
+ , 
+{ 
+"frequencyRank": "744","word": "experiment"} 
+
+ , 
+{ 
+"frequencyRank": "745","word": "engine"} 
+
+ , 
+{ 
+"frequencyRank": "746","word": "alone"} 
+
+ , 
+{ 
+"frequencyRank": "747","word": "drawing"} 
+
+ , 
+{ 
+"frequencyRank": "748","word": "east"} 
+
+ , 
+{ 
+"frequencyRank": "749","word": "choose"} 
+
+ , 
+{ 
+"frequencyRank": "750","word": "single"} 
+
+ , 
+{ 
+"frequencyRank": "751","word": "touch"} 
+
+ , 
+{ 
+"frequencyRank": "752","word": "information"} 
+
+ , 
+{ 
+"frequencyRank": "753","word": "express"} 
+
+ , 
+{ 
+"frequencyRank": "754","word": "mouth"} 
+
+ , 
+{ 
+"frequencyRank": "755","word": "yard"} 
+
+ , 
+{ 
+"frequencyRank": "756","word": "equal"} 
+
+ , 
+{ 
+"frequencyRank": "757","word": "decimal"} 
+
+ , 
+{ 
+"frequencyRank": "758","word": "yourself"} 
+
+ , 
+{ 
+"frequencyRank": "759","word": "control"} 
+
+ , 
+{ 
+"frequencyRank": "760","word": "practice"} 
+
+ , 
+{ 
+"frequencyRank": "761","word": "report"} 
+
+ , 
+{ 
+"frequencyRank": "762","word": "straight"} 
+
+ , 
+{ 
+"frequencyRank": "763","word": "rise"} 
+
+ , 
+{ 
+"frequencyRank": "764","word": "statement"} 
+
+ , 
+{ 
+"frequencyRank": "765","word": "stick"} 
+
+ , 
+{ 
+"frequencyRank": "766","word": "party"} 
+
+ , 
+{ 
+"frequencyRank": "767","word": "seeds"} 
+
+ , 
+{ 
+"frequencyRank": "768","word": "suppose"} 
+
+ , 
+{ 
+"frequencyRank": "769","word": "woman"} 
+
+ , 
+{ 
+"frequencyRank": "770","word": "coast"} 
+
+ , 
+{ 
+"frequencyRank": "771","word": "bank"} 
+
+ , 
+{ 
+"frequencyRank": "772","word": "period"} 
+
+ , 
+{ 
+"frequencyRank": "773","word": "wire"} 
+
+ , 
+{ 
+"frequencyRank": "774","word": "pay"} 
+
+ , 
+{ 
+"frequencyRank": "775","word": "clean"} 
+
+ , 
+{ 
+"frequencyRank": "776","word": "visit"} 
+
+ , 
+{ 
+"frequencyRank": "777","word": "bit"} 
+
+ , 
+{ 
+"frequencyRank": "778","word": "whose"} 
+
+ , 
+{ 
+"frequencyRank": "779","word": "received"} 
+
+ , 
+{ 
+"frequencyRank": "780","word": "garden"} 
+
+ , 
+{ 
+"frequencyRank": "781","word": "please"} 
+
+ , 
+{ 
+"frequencyRank": "782","word": "strange"} 
+
+ , 
+{ 
+"frequencyRank": "783","word": "caught"} 
+
+ , 
+{ 
+"frequencyRank": "784","word": "fell"} 
+
+ , 
+{ 
+"frequencyRank": "785","word": "team"} 
+
+ , 
+{ 
+"frequencyRank": "786","word": "God"} 
+
+ , 
+{ 
+"frequencyRank": "787","word": "captain"} 
+
+ , 
+{ 
+"frequencyRank": "788","word": "direct"} 
+
+ , 
+{ 
+"frequencyRank": "789","word": "ring"} 
+
+ , 
+{ 
+"frequencyRank": "790","word": "serve"} 
+
+ , 
+{ 
+"frequencyRank": "791","word": "child"} 
+
+ , 
+{ 
+"frequencyRank": "792","word": "desert"} 
+
+ , 
+{ 
+"frequencyRank": "793","word": "increase"} 
+
+ , 
+{ 
+"frequencyRank": "794","word": "history"} 
+
+ , 
+{ 
+"frequencyRank": "795","word": "cost"} 
+
+ , 
+{ 
+"frequencyRank": "796","word": "maybe"} 
+
+ , 
+{ 
+"frequencyRank": "797","word": "business"} 
+
+ , 
+{ 
+"frequencyRank": "798","word": "separate"} 
+
+ , 
+{ 
+"frequencyRank": "799","word": "break"} 
+
+ , 
+{ 
+"frequencyRank": "800","word": "uncle"} 
+
+ , 
+{ 
+"frequencyRank": "801","word": "hunting"} 
+
+ , 
+{ 
+"frequencyRank": "802","word": "flow"} 
+
+ , 
+{ 
+"frequencyRank": "803","word": "lady"} 
+
+ , 
+{ 
+"frequencyRank": "804","word": "students"} 
+
+ , 
+{ 
+"frequencyRank": "805","word": "human"} 
+
+ , 
+{ 
+"frequencyRank": "806","word": "art"} 
+
+ , 
+{ 
+"frequencyRank": "807","word": "feeling"} 
+
+ , 
+{ 
+"frequencyRank": "808","word": "supply"} 
+
+ , 
+{ 
+"frequencyRank": "809","word": "corner"} 
+
+ , 
+{ 
+"frequencyRank": "810","word": "electric"} 
+
+ , 
+{ 
+"frequencyRank": "811","word": "insects"} 
+
+ , 
+{ 
+"frequencyRank": "812","word": "crops"} 
+
+ , 
+{ 
+"frequencyRank": "813","word": "tone"} 
+
+ , 
+{ 
+"frequencyRank": "814","word": "hit"} 
+
+ , 
+{ 
+"frequencyRank": "815","word": "sand"} 
+
+ , 
+{ 
+"frequencyRank": "816","word": "doctor"} 
+
+ , 
+{ 
+"frequencyRank": "817","word": "provide"} 
+
+ , 
+{ 
+"frequencyRank": "818","word": "thus"} 
+
+ , 
+{ 
+"frequencyRank": "819","word": "won"} 
+
+ , 
+{ 
+"frequencyRank": "820","word": "â??"} 
+
+ , 
+{ 
+"frequencyRank": "821","word": "t"} 
+
+ , 
+{ 
+"frequencyRank": "822","word": "cook"} 
+
+ , 
+{ 
+"frequencyRank": "823","word": "bones"} 
+
+ , 
+{ 
+"frequencyRank": "824","word": "mall"} 
+
+ , 
+{ 
+"frequencyRank": "825","word": "board"} 
+
+ , 
+{ 
+"frequencyRank": "826","word": "modern"} 
+
+ , 
+{ 
+"frequencyRank": "827","word": "compound"} 
+
+ , 
+{ 
+"frequencyRank": "828","word": "mine"} 
+
+ , 
+{ 
+"frequencyRank": "829","word": "wasn"} 
+
+ , 
+{ 
+"frequencyRank": "830","word": "â??"} 
+
+ , 
+{ 
+"frequencyRank": "831","word": "t"} 
+
+ , 
+{ 
+"frequencyRank": "832","word": "fit"} 
+
+ , 
+{ 
+"frequencyRank": "833","word": "addition"} 
+
+ , 
+{ 
+"frequencyRank": "834","word": "belong"} 
+
+ , 
+{ 
+"frequencyRank": "835","word": "safe"} 
+
+ , 
+{ 
+"frequencyRank": "836","word": "soldiers"} 
+
+ , 
+{ 
+"frequencyRank": "837","word": "guess"} 
+
+ , 
+{ 
+"frequencyRank": "838","word": "silent"} 
+
+ , 
+{ 
+"frequencyRank": "839","word": "trade"} 
+
+ , 
+{ 
+"frequencyRank": "840","word": "rather"} 
+
+ , 
+{ 
+"frequencyRank": "841","word": "compare"} 
+
+ , 
+{ 
+"frequencyRank": "842","word": "crowd"} 
+
+ , 
+{ 
+"frequencyRank": "843","word": "poem"} 
+
+ , 
+{ 
+"frequencyRank": "844","word": "enjoy"} 
+
+ , 
+{ 
+"frequencyRank": "845","word": "elements"} 
+
+ , 
+{ 
+"frequencyRank": "846","word": "indicate"} 
+
+ , 
+{ 
+"frequencyRank": "847","word": "except"} 
+
+ , 
+{ 
+"frequencyRank": "848","word": "expect"} 
+
+ , 
+{ 
+"frequencyRank": "849","word": "flat"} 
+
+ , 
+{ 
+"frequencyRank": "850","word": "seven"} 
+
+ , 
+{ 
+"frequencyRank": "851","word": "interesting"} 
+
+ , 
+{ 
+"frequencyRank": "852","word": "sense"} 
+
+ , 
+{ 
+"frequencyRank": "853","word": "string"} 
+
+ , 
+{ 
+"frequencyRank": "854","word": "blow"} 
+
+ , 
+{ 
+"frequencyRank": "855","word": "famous"} 
+
+ , 
+{ 
+"frequencyRank": "856","word": "value"} 
+
+ , 
+{ 
+"frequencyRank": "857","word": "wings"} 
+
+ , 
+{ 
+"frequencyRank": "858","word": "movement"} 
+
+ , 
+{ 
+"frequencyRank": "859","word": "pole"} 
+
+ , 
+{ 
+"frequencyRank": "860","word": "exciting"} 
+
+ , 
+{ 
+"frequencyRank": "861","word": "branches"} 
+
+ , 
+{ 
+"frequencyRank": "862","word": "thick"} 
+
+ , 
+{ 
+"frequencyRank": "863","word": "blood"} 
+
+ , 
+{ 
+"frequencyRank": "864","word": "lie"} 
+
+ , 
+{ 
+"frequencyRank": "865","word": "spot"} 
+
+ , 
+{ 
+"frequencyRank": "866","word": "bell"} 
+
+ , 
+{ 
+"frequencyRank": "867","word": "fun"} 
+
+ , 
+{ 
+"frequencyRank": "868","word": "loud"} 
+
+ , 
+{ 
+"frequencyRank": "869","word": "consider"} 
+
+ , 
+{ 
+"frequencyRank": "870","word": "suggested"} 
+
+ , 
+{ 
+"frequencyRank": "871","word": "thin"} 
+
+ , 
+{ 
+"frequencyRank": "872","word": "position"} 
+
+ , 
+{ 
+"frequencyRank": "873","word": "entered"} 
+
+ , 
+{ 
+"frequencyRank": "874","word": "fruit"} 
+
+ , 
+{ 
+"frequencyRank": "875","word": "tied"} 
+
+ , 
+{ 
+"frequencyRank": "876","word": "rich"} 
+
+ , 
+{ 
+"frequencyRank": "877","word": "dollars"} 
+
+ , 
+{ 
+"frequencyRank": "878","word": "send"} 
+
+ , 
+{ 
+"frequencyRank": "879","word": "sight"} 
+
+ , 
+{ 
+"frequencyRank": "880","word": "chief"} 
+
+ , 
+{ 
+"frequencyRank": "881","word": "Japanese"} 
+
+ , 
+{ 
+"frequencyRank": "882","word": "stream"} 
+
+ , 
+{ 
+"frequencyRank": "883","word": "planets"} 
+
+ , 
+{ 
+"frequencyRank": "884","word": "rhythm"} 
+
+ , 
+{ 
+"frequencyRank": "885","word": "eight"} 
+
+ , 
+{ 
+"frequencyRank": "886","word": "science"} 
+
+ , 
+{ 
+"frequencyRank": "887","word": "major"} 
+
+ , 
+{ 
+"frequencyRank": "888","word": "observe"} 
+
+ , 
+{ 
+"frequencyRank": "889","word": "tube"} 
+
+ , 
+{ 
+"frequencyRank": "890","word": "necessary"} 
+
+ , 
+{ 
+"frequencyRank": "891","word": "weight"} 
+
+ , 
+{ 
+"frequencyRank": "892","word": "meat"} 
+
+ , 
+{ 
+"frequencyRank": "893","word": "lifted"} 
+
+ , 
+{ 
+"frequencyRank": "894","word": "process"} 
+
+ , 
+{ 
+"frequencyRank": "895","word": "army"} 
+
+ , 
+{ 
+"frequencyRank": "896","word": "hat"} 
+
+ , 
+{ 
+"frequencyRank": "897","word": "property"} 
+
+ , 
+{ 
+"frequencyRank": "898","word": "particular"} 
+
+ , 
+{ 
+"frequencyRank": "899","word": "swim"} 
+
+ , 
+{ 
+"frequencyRank": "900","word": "terms"} 
+
+ , 
+{ 
+"frequencyRank": "901","word": "current"} 
+
+ , 
+{ 
+"frequencyRank": "902","word": "park"} 
+
+ , 
+{ 
+"frequencyRank": "903","word": "sell"} 
+
+ , 
+{ 
+"frequencyRank": "904","word": "shoulder"} 
+
+ , 
+{ 
+"frequencyRank": "905","word": "industry"} 
+
+ , 
+{ 
+"frequencyRank": "906","word": "wash"} 
+
+ , 
+{ 
+"frequencyRank": "907","word": "block"} 
+
+ , 
+{ 
+"frequencyRank": "908","word": "spread"} 
+
+ , 
+{ 
+"frequencyRank": "909","word": "cattle"} 
+
+ , 
+{ 
+"frequencyRank": "910","word": "wife"} 
+
+ , 
+{ 
+"frequencyRank": "911","word": "sharp"} 
+
+ , 
+{ 
+"frequencyRank": "912","word": "company"} 
+
+ , 
+{ 
+"frequencyRank": "913","word": "radio"} 
+
+ , 
+{ 
+"frequencyRank": "914","word": "we"} 
+
+ , 
+{ 
+"frequencyRank": "915","word": "â??ll"} 
+
+ , 
+{ 
+"frequencyRank": "916","word": "action"} 
+
+ , 
+{ 
+"frequencyRank": "917","word": "capital"} 
+
+ , 
+{ 
+"frequencyRank": "918","word": "factories"} 
+
+ , 
+{ 
+"frequencyRank": "919","word": "settled"} 
+
+ , 
+{ 
+"frequencyRank": "920","word": "yellow"} 
+
+ , 
+{ 
+"frequencyRank": "921","word": "isn"} 
+
+ , 
+{ 
+"frequencyRank": "922","word": "â??"} 
+
+ , 
+{ 
+"frequencyRank": "923","word": "t"} 
+
+ , 
+{ 
+"frequencyRank": "924","word": "southern"} 
+
+ , 
+{ 
+"frequencyRank": "925","word": "truck"} 
+
+ , 
+{ 
+"frequencyRank": "926","word": "fair"} 
+
+ , 
+{ 
+"frequencyRank": "927","word": "printed"} 
+
+ , 
+{ 
+"frequencyRank": "928","word": "wouldn"} 
+
+ , 
+{ 
+"frequencyRank": "929","word": "â??"} 
+
+ , 
+{ 
+"frequencyRank": "930","word": "t"} 
+
+ , 
+{ 
+"frequencyRank": "931","word": "ahead"} 
+
+ , 
+{ 
+"frequencyRank": "932","word": "chance"} 
+
+ , 
+{ 
+"frequencyRank": "933","word": "born"} 
+
+ , 
+{ 
+"frequencyRank": "934","word": "level"} 
+
+ , 
+{ 
+"frequencyRank": "935","word": "triangle"} 
+
+ , 
+{ 
+"frequencyRank": "936","word": "molecules"} 
+
+ , 
+{ 
+"frequencyRank": "937","word": "France"} 
+
+ , 
+{ 
+"frequencyRank": "938","word": "repeated"} 
+
+ , 
+{ 
+"frequencyRank": "939","word": "column"} 
+
+ , 
+{ 
+"frequencyRank": "940","word": "western"} 
+
+ , 
+{ 
+"frequencyRank": "941","word": "church"} 
+
+ , 
+{ 
+"frequencyRank": "942","word": "sister"} 
+
+ , 
+{ 
+"frequencyRank": "943","word": "oxygen"} 
+
+ , 
+{ 
+"frequencyRank": "944","word": "plural"} 
+
+ , 
+{ 
+"frequencyRank": "945","word": "various"} 
+
+ , 
+{ 
+"frequencyRank": "946","word": "agreed"} 
+
+ , 
+{ 
+"frequencyRank": "947","word": "opposite"} 
+
+ , 
+{ 
+"frequencyRank": "948","word": "wrong"} 
+
+ , 
+{ 
+"frequencyRank": "949","word": "chart"} 
+
+ , 
+{ 
+"frequencyRank": "950","word": "prepared"} 
+
+ , 
+{ 
+"frequencyRank": "951","word": "pretty"} 
+
+ , 
+{ 
+"frequencyRank": "952","word": "solution"} 
+
+ , 
+{ 
+"frequencyRank": "953","word": "fresh"} 
+
+ , 
+{ 
+"frequencyRank": "954","word": "shop"} 
+
+ , 
+{ 
+"frequencyRank": "955","word": "suffix"} 
+
+ , 
+{ 
+"frequencyRank": "956","word": "especially"} 
+
+ , 
+{ 
+"frequencyRank": "957","word": "shoes"} 
+
+ , 
+{ 
+"frequencyRank": "958","word": "actually"} 
+
+ , 
+{ 
+"frequencyRank": "959","word": "nose"} 
+
+ , 
+{ 
+"frequencyRank": "960","word": "afraid"} 
+
+ , 
+{ 
+"frequencyRank": "961","word": "dead"} 
+
+ , 
+{ 
+"frequencyRank": "962","word": "sugar"} 
+
+ , 
+{ 
+"frequencyRank": "963","word": "adjective"} 
+
+ , 
+{ 
+"frequencyRank": "964","word": "fig"} 
+
+ , 
+{ 
+"frequencyRank": "965","word": "office"} 
+
+ , 
+{ 
+"frequencyRank": "966","word": "huge"} 
+
+ , 
+{ 
+"frequencyRank": "967","word": "gun"} 
+
+ , 
+{ 
+"frequencyRank": "968","word": "similar"} 
+
+ , 
+{ 
+"frequencyRank": "969","word": "death"} 
+
+ , 
+{ 
+"frequencyRank": "970","word": "score"} 
+
+ , 
+{ 
+"frequencyRank": "971","word": "forward"} 
+
+ , 
+{ 
+"frequencyRank": "972","word": "stretched"} 
+
+ , 
+{ 
+"frequencyRank": "973","word": "experience"} 
+
+ , 
+{ 
+"frequencyRank": "974","word": "rose"} 
+
+ , 
+{ 
+"frequencyRank": "975","word": "allow"} 
+
+ , 
+{ 
+"frequencyRank": "976","word": "fear"} 
+
+ , 
+{ 
+"frequencyRank": "977","word": "workers"} 
+
+ , 
+{ 
+"frequencyRank": "978","word": "Washington"} 
+
+ , 
+{ 
+"frequencyRank": "979","word": "Greek"} 
+
+ , 
+{ 
+"frequencyRank": "980","word": "women"} 
+
+ , 
+{ 
+"frequencyRank": "981","word": "bought"} 
+
+ , 
+{ 
+"frequencyRank": "982","word": "led"} 
+
+ , 
+{ 
+"frequencyRank": "983","word": "march"} 
+
+ , 
+{ 
+"frequencyRank": "984","word": "northern"} 
+
+ , 
+{ 
+"frequencyRank": "985","word": "create"} 
+
+ , 
+{ 
+"frequencyRank": "986","word": "British"} 
+
+ , 
+{ 
+"frequencyRank": "987","word": "difficult"} 
+
+ , 
+{ 
+"frequencyRank": "988","word": "match"} 
+
+ , 
+{ 
+"frequencyRank": "989","word": "win"} 
+
+ , 
+{ 
+"frequencyRank": "990","word": "doesn"} 
+
+ , 
+{ 
+"frequencyRank": "991","word": "â??"} 
+
+ , 
+{ 
+"frequencyRank": "992","word": "t"} 
+
+ , 
+{ 
+"frequencyRank": "993","word": "steel"} 
+
+ , 
+{ 
+"frequencyRank": "994","word": "total"} 
+
+ , 
+{ 
+"frequencyRank": "995","word": "deal"} 
+
+ , 
+{ 
+"frequencyRank": "996","word": "determine"} 
+
+ , 
+{ 
+"frequencyRank": "997","word": "evening"} 
+
+ , 
+{ 
+"frequencyRank": "998","word": "hoe"} 
+
+ , 
+{ 
+"frequencyRank": "999","word": "rope"} 
+
+ , 
+{ 
+"frequencyRank": "1000","word": "cotton"} 
+
+ , 
+{ 
+"frequencyRank": "1001","word": "apple"} 
+
+ , 
+{ 
+"frequencyRank": "1002","word": "details"} 
+
+ , 
+{ 
+"frequencyRank": "1003","word": "entire"} 
+
+ , 
+{ 
+"frequencyRank": "1004","word": "corn"} 
+
+ , 
+{ 
+"frequencyRank": "1005","word": "substances"} 
+
+ , 
+{ 
+"frequencyRank": "1006","word": "smell"} 
+
+ , 
+{ 
+"frequencyRank": "1007","word": "tools"} 
+
+ , 
+{ 
+"frequencyRank": "1008","word": "conditions"} 
+
+ , 
+{ 
+"frequencyRank": "1009","word": "cows"} 
+
+ , 
+{ 
+"frequencyRank": "1010","word": "track"} 
+
+ , 
+{ 
+"frequencyRank": "1011","word": "arrived"} 
+
+ , 
+{ 
+"frequencyRank": "1012","word": "located"} 
+
+ , 
+{ 
+"frequencyRank": "1013","word": "sir"} 
+
+ , 
+{ 
+"frequencyRank": "1014","word": "seat"} 
+
+ , 
+{ 
+"frequencyRank": "1015","word": "division"} 
+
+ , 
+{ 
+"frequencyRank": "1016","word": "effect"} 
+
+ , 
+{ 
+"frequencyRank": "1017","word": "underline"} 
+
+ , 
+{ 
+"frequencyRank": "1018","word": "view"} 
+]
+                                                      
+            ,
+    "author": "Edward B Fry",                                    
+    "authorOriginalPublication": "Teaching a Basic Reading Vocabulary. Elementary English, January 1960.",
+    "jsonCompilationBy": "Kevin J Bowman",
+    "jsonCompilationSource": "https://www.kevinjbowman.com/sightwords/"                                          
+                                                      
+}
